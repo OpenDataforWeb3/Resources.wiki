@@ -23,4 +23,4 @@ DTube:
 
 Questions:
 - what are they like - for a creator?  
-- token models - is there a way for a channel to somehow share tokens w/ a creator?
+- token models - is there a way for a channel such as ODC to automatically share tokens w/ a creator?
