@@ -14,6 +14,7 @@ DTube:
 - positives:  well they seem to be open source!  https://github.com/dtube
    - seems like a good Discord:  https://discord.gg/dtube
    - IPFS based 
+   - interesting governance model:  https://d.tube/#!/election
 - negatives:
    - again - app specific blockchain
    - UX a bit immature vs. Odyseey 
