@@ -6,6 +6,11 @@
 - web site 
 - eth denver & other events?
 
+
+Notes from 11/29/22
+
+- Steff, epowell101, PouPou
+
 What exactly is the relationship between FDD & ODC?
 - supportive and they have objectives to support us
 - how can we make sure this community knows about the FDD approaches?
