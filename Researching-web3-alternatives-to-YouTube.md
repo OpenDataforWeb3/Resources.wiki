@@ -2,7 +2,7 @@ We want to start sharing how to and other videos.  Perhaps the ODC should lead b
 
 [Decent write up here](https://blockonomi.com/youtube-alternative/)
 
-LBRY:  very well known - Odyseey is the in-browser app that uses LBRY
+LBRY:  Odyseey is the in-browser app that uses LBRY
 - positives: well known & possibly the most mature
 - negatives:
   - unclear long term viability of this app specific blockchain
