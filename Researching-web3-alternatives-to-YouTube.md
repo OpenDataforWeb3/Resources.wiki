@@ -10,5 +10,16 @@ LBRY:  very well known - Odyseey is the in-browser app that uses LBRY
 - explanation:  https://lbry.com/what
 - example:  search for ethereum content:  https://odysee.com/$/search?q=ethereum
 
+DTube:  
+- positives:  well they seem to be open source!  https://github.com/dtube
+   - seems like a good Discord:  https://discord.gg/dtube
+   - IPFS based 
+- negatives:
+   - again - app specific blockchain
+   - UX a bit immature vs. Odyseey 
+- explanation: FAQs:  https://d.tube/#!/wiki/faq/README
+- example:  search for ethereum content:  https://d.tube/#!/s/ethereum
 
-
+Questions:
+- what are they like - for a creator?  
+- token models - is there a way for a channel to somehow share tokens w/ a creator?
