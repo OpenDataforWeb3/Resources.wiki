@@ -1,0 +1,3 @@
+- [home](https://github.com/OpenDataforWeb3/Landscape/wiki/)
+- [Meeting 29 Nov 2022](https://github.com/OpenDataforWeb3/Landscape/wiki/Agenda-for-weekly-discussion:--11-29-2022/_edit)
+- [Meeting 06 Dec 2022](https://github.com/OpenDataforWeb3/Landscape/wiki/Agenda-for-weekly-discussion:--12-06-2022/_edit
