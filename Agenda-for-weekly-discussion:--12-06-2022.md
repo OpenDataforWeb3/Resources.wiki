@@ -3,6 +3,7 @@ attendees:
 
 agenda:
 - POAP
+- Twitter Space(s)!
 - Hackathon
 - Sponsor outreach
 - blog
