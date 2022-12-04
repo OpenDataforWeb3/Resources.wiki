@@ -9,5 +9,5 @@ agenda:
 - website
 - EthDenver talk and host event
 - ODC on Lens
-- (GitHub) issues
+- (GitHub) issues: directing discord users to priorities, closing issues over a few weeks old
 - ...
