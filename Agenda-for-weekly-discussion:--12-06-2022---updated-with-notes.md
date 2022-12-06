@@ -14,6 +14,8 @@ agenda:
    - epowell introduced Baoki who is full time at FDD Gitcoin and will be helping
    - please provide feedback on the hackathon structure
    - Thomas Jay from TrueBlocks indicated that he would be willing to be a small sponsor - as a part of an effort to support "permissionless" infra
+   - work ongoing to build a FAQ or key definitions; seems like Steff & Baoki are leading here
+   - we can offer bounties as well in the hackathon for favorite entries
 
 - ODC on and with Lens (response to their email)
    - discussed; maybe we could make it such that only entrants to the hackathon would receive a Lens protocol
@@ -26,7 +28,13 @@ agenda:
 
 - blog
 - website  
-   - Sarob volunteered to help our community member who is working on it - 
+   - Sarob volunteered to help our community member who is working on it - Zachio - epowell did introduction in Discord
+
 - EthDenver talk and host event
+    - epowell to ping MMM (Gitcoin marketing) to see about participating with them
+    - epowell did get invite from Eth Denver - idea is a) a panel on anti-sybil and b) a IRL meet-up
+
 - (GitHub) issues: directing discord users to priorities, closing issues over a few weeks old
+    - We talked about adding people as admins to Github to assist; the basic workflow is to try to remember to enter ideas of useful work into issues
+
 - ...
