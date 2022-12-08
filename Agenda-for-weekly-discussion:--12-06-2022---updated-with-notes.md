@@ -1,5 +1,5 @@
 attendees:
-- 7-8 attendees:
+- 7-8 attendees: epowell101, spacet, gray, paupau, baoki, sarob, and possibly 1-2 users missed
 
 agenda:
 - POAP
