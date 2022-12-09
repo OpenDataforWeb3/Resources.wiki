@@ -4,6 +4,8 @@
 - Comms
   - Discord [https://t.co/wrwNl9yKFv](https://t.co/wrwNl9yKFv)
   - Twitter [https://twitter.com/OpenDataforWeb3](https://twitter.com/OpenDataforWeb3)
+  - [Web version of Events Calendar](https://calendar.google.com/calendar/embed?src=698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932%40group.calendar.google.com&ctz=America%2FLos_Angeles)
+  - [Subscribe to the Events Calendar](https://calendar.google.com/calendar/ical/698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932%40group.calendar.google.com/public/basic.ics). Instructions can be [found here](https://support.google.com/calendar/answer/37100?hl=en&co=GENIE.Platform%3DDesktop&oco=1).
 - Meetings
   - Meet every Tuesday 6:30am PT on the ODC discord meeting room 1
 - Research
