@@ -1,4 +1,4 @@
-## * What is Sybil Attacks and why we should fight it?
+##  What is Sybil Attacks and why we should fight it?
 
 The name Sybil originated from a medical case of a woman called Sybil, she was diagnosed  with multiple personality disorder. 
 Sybil attack is a kind of "fraud" that occurs on systems/organizations where actions and rewards are calculated based on "one human, one identity", fraudsters or 'sybils' create multiple identities in an attempt to control (vote) or profit ( distributions of funds or rewards).
