@@ -5,3 +5,8 @@ Agenda:
 - give and receive positive vibes
 
 2.  New items:  (please add)
+- Landscape - epowell101 has been adding to this based on inputs via Issues.  This is a great start.  Do we want to start to have core committers?  
+- FAQs & other resources: progress!  next steps?
+- Twitter space(s)
+- Sponsor update: see tracking sheet in Discord - progress
+- Governance:  FactoryDAO?  Also revising plan that we may be able to turn into our first proposal?
