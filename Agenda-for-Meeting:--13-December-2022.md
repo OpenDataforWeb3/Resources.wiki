@@ -10,3 +10,4 @@ Agenda:
 - Twitter space(s)
 - Sponsor update: see tracking sheet in Discord - progress
 - Governance:  FactoryDAO?  Also revising plan that we may be able to turn into our first proposal that we work on in a collaborative way, similar to JokeDAO?
+- add new repository opendataforweb3.github.io to support the website
