@@ -9,4 +9,4 @@ Agenda:
 - FAQs & other resources: progress!  next steps?
 - Twitter space(s)
 - Sponsor update: see tracking sheet in Discord - progress
-- Governance:  FactoryDAO?  Also revising plan that we may be able to turn into our first proposal?
+- Governance:  FactoryDAO?  Also revising plan that we may be able to turn into our first proposal that we work on in a collaborative way, similar to JokeDAO?
