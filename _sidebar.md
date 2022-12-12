@@ -5,5 +5,5 @@
 - [Meeting 06 Dec 2022](https://github.com/OpenDataforWeb3/Landscape/wiki/Agenda-for-weekly-discussion:--12-06-2022---updated-with-notes)
 - [Meeting 29 Nov 2022](https://github.com/OpenDataforWeb3/Landscape/wiki/Agenda-for-weekly-discussion:--11-29-2022/_edit)
 - [Twitter space: Open Data Science Hackathon 16 Nov 2022](https://twitter.com/opendataforweb3/status/1590791861241024513?s=21&t=J0gw-gczCbl_rXPhLKIeRA)
-
+- [October Hackathon](https://gov.gitcoin.co/t/opendata-community-hackathon-results/11943)
 
