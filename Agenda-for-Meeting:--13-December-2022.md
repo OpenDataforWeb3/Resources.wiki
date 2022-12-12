@@ -13,3 +13,4 @@ Agenda:
 - Working site is published at https://opendataforweb3.github.io/Landscape/
   - add new repository opendataforweb3.github.io to support the website
   - It needs some marketing advice / direction on content and formatting
+- I want to add rules that require commits to our important branches to use a PR. With a few of us making contributions, I am concerned that we might start overwriting each other. This will force repository owners to create PRs as well as regular contributors. 
