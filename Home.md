@@ -8,6 +8,7 @@
   - Subscribe to the Events Calendar by adding [this URL](https://calendar.google.com/calendar/ical/698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932%40group.calendar.google.com/public/basic.ics) to gcal. Instructions can be [found here](https://support.google.com/calendar/answer/37100?hl=en&co=GENIE.Platform%3DDesktop&oco=1).
 - Meetings
   - Meet every Tuesday 6:30am PT on the ODC discord meeting room 1
+  - Twitter spaces - usually Thursday am at 7:00am PT with interesting projects and other OpenData subjects - check our Twitter
 - Research
   - [Researching web3 alternatives to YouTube](https://github.com/OpenDataforWeb3/Landscape/wiki/Researching-web3-alternatives-to-YouTube/_edit)
   - [FAQ Starting-Sybil-fighting](https://github.com/OpenDataforWeb3/Landscape/wiki/FAQ/_edit)
