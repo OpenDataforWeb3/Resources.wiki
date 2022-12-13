@@ -8,8 +8,8 @@ Agenda:
 - Landscape - epowell101 has been adding to this based on inputs via Issues.  This is a great start.  Do we want to start to have core committers?  
 - FAQs & other resources: progress!  next steps?
 - Twitter space(s)
-- Sponsor update: see tracking sheet in Discord - progress
-- Governance:  FactoryDAO?  Also revising plan that we may be able to turn into our first proposal that we work on in a collaborative way, similar to JokeDAO?
+- Sponsor update: specific proposal from Ocean; also considerable interest from Pocket and TrueBlocks
+- Governance:  FactoryDAO?  Who wants to lead a POC immediately?
 - @sarob, @spacetristan Working site is published at https://opendataforweb3.github.io/Landscape/
   - add new repository opendataforweb3.github.io to support the website
   - It needs some marketing advice / direction on content and formatting
@@ -20,4 +20,4 @@ Agenda:
     - we could do this - and thereby also perhaps have access to an incredible data set for training as well as giving back to the community
     - it would require we get the governance we need anyway up and running pretty soon
     - could use it on Ocean as well - access gated 
-- @sarob orbit is referenced by Nader Lens in his devrel writeup as a good community tool. I want to explore using it but it needs access to discord and github. I wanted to ask about it before jumping ahead. 
+- @sarob orbit is referenced by Nader Lens in his devrel writeup as a good community tool. I want to explore using it but it needs access to discord and github. I wanted to ask about it before jumping ahead.  
