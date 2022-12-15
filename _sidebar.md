@@ -1,6 +1,6 @@
 - [home](https://github.com/OpenDataforWeb3/Landscape/wiki/)
 
-- [Twitter space: Trust Protocol & the ODC - Intro & collaboration 15 Dec 2022 7am PT](https://twitter.com/i/spaces/1MnxnpWYokVGO)
+- [Twitter space: Time ordered graph DB - Raphtory 15 Dec 2022 7am PT](https://twitter.com/i/spaces/1MnxnpWYokVGO)
 - [Meeting 13 Dec 2022](https://github.com/OpenDataforWeb3/Landscape/wiki/Agenda-for-Meeting:--13-December-2022/_edit)
 - [Meeting 06 Dec 2022](https://github.com/OpenDataforWeb3/Landscape/wiki/Agenda-for-weekly-discussion:--12-06-2022---updated-with-notes)
 - [Meeting 29 Nov 2022](https://github.com/OpenDataforWeb3/Landscape/wiki/Agenda-for-weekly-discussion:--11-29-2022/_edit)
