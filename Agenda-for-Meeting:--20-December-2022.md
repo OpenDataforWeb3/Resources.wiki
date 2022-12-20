@@ -1,12 +1,13 @@
 Agenda:
-- review status of prep for hackathon:  
+- Review status of prep for hackathon: https://github.com/OpenDataforWeb3/Landscape/issues/25
    - FAQs
-   - Sponsors - activation
-   - Outreach & promotion
+   - Sponsors - activation:  [summary deck](https://docs.google.com/presentation/d/12w9tntIML2NGA0L1sBsLoOW0pZ567ZBLYKIa_MxJD6U/edit?usp=sharing ) 
+   - Outreach & promotion:  [draft plan](https://docs.google.com/document/d/1hQL81C6LJqCbUAVjDisU-Mx6TOD1_rKqz6FRBgFGjKE/edit#)
      - website!
      - landscape
      - research
    - Finalize structure
+     - note there will be some bounties for community building
    - POC of voting
    - Gitcoin site
 - Building our connections:
