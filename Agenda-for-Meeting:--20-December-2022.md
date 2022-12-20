@@ -19,6 +19,9 @@ Agenda:
    - Gitcoin site
 - Building our connections:
    - LENS profiles
+
+-- Steffi says doing research - finding so far that "orb" may be the best solution using Lens protocol for us-- 
+
    - please star the Landscape repository 
    - Mandarin channel & more with the help of TrustaLabs
 
