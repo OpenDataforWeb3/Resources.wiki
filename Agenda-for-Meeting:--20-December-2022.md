@@ -28,3 +28,5 @@ Agenda:
    - what are reasonable objectives to rally around?
    - and how should we work on that planning?
    - what do we each want to take on?
+
+NEXT WEEK - epowell101 won't be available - however community may well meet
