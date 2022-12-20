@@ -1,0 +1,18 @@
+Agenda:
+- review status of prep for hackathon:  
+   - FAQs
+   - Sponsors - activation
+   - Outreach & promotion
+     - website!
+     - landscape
+     - research
+   - Finalize structure
+   - POC of voting
+   - Gitcoin site
+- Building our connections:
+   - LENS profiles
+   - please star the Landscape repository 
+- 2023 goals for the community?
+   - what are reasonable objectives to rally around?
+   - and how should we work on that planning?
+   - what do we each want to take on?
