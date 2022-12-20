@@ -13,6 +13,7 @@ Agenda:
 - Building our connections:
    - LENS profiles
    - please star the Landscape repository 
+   - Mandarin channel & more with the help of TrustaLabs
 - 2023 goals for the community?
    - what are reasonable objectives to rally around?
    - and how should we work on that planning?
