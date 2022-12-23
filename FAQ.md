@@ -19,5 +19,12 @@ In ep 36 of Green Pill podcast, Kevin Owocki and Petr Porobov, founder of Upala,
 
 * [36 - Creating Sybil Resistance with Upala Founder Petr Porobov]( https://open.spotify.com/episode/1Mz7efMzvziu1I8PZXS44O?si=rUpVFBQCSFOj88mK3ncw9Q)
 
+## Where can I find more sybil fighting content?  
+* [Gitcoin Fraud Defense and Detection Forum](https://gov.gitcoin.co/tag/fdd)  
+* [Green Pill Podcast](https://greenpill.party/#podcast)- Season 2 is dedicated to regenerative society, some episodes are focused on Digital Identities and Sybil Fighting   
+* [BlockScience Blog](https://medium.com/block-science)- Articles with analyses of passed Gitcoin Grants Rounds and other complex system analyses.   
+* [Prof. Brain Ford Papers](https://bford.info/pub/) - Prof Brian Ford has studies on decentralized systems, identity and blockchain. Special highlight to :  
+ _Identity and Personhood in Digital Democracy: Evaluating Inclusion, Equality, Security, and Privacy in Pseudonym Parties and Other Proofs of Personhood_ 
+
 
 
