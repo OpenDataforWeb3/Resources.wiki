@@ -13,5 +13,23 @@ Hackathon:
 
 Other:
 - applied for a talk for us at Eth Denver
-- voting - work ongoing on methods to help us to organize ourselves at least for our voting in the hackathon
+- voting - work ongoing on methods to help us to organize ourselves at least for our voting in the hackathon 
 - doing some planning for 2023 - for sponsor ++ outreach and discussion
+
+
+
+Notes:
+- Review of POKT endpoints
+- Shout out to Zen for UNICEF and Fantom round datasets
+- Bella to check in with Kish on Lego details to finalise write-up
+- Check in with Tristan to confirm push of newest web template @stefi_says
+- Managing sister site to be discussed once we finalise issue/contributor tracking
+- Voting for Bounty submissions ** Need to start discussion on this - This may already be detailed in organizational-design 
+- Request for community to check in and add their thoughts (Thoughts to be be presented by Friday)
+- Sustainable models for capturing and creating value 
+- How do we bring in value and create value for the community? What does the business model for ODC look like?
+- Documentation of our thoughts and plans on Notion. Work started in organizational-design - @curiousrabbit.eth and @sarob
+- More connection with FDD in regards to explaining - Zen mentioned adding last hackathon resources and checking in with Jacob about Lego writeup
+- Sean working on systems for PR and spoke with PouPou in regards to project management (Github project and Dwork). Checkout and review the Github project
+
+
