@@ -2,6 +2,7 @@
 
 - [Project](/OpenDataforWeb3/Landscape/)
   - [How to Contribute](https://github.com/OpenDataforWeb3/Landscape/blob/main/CONTRIBUTING.md)
+  - [Current Project Work](https://github.com/orgs/OpenDataforWeb3/projects/1)
 - Comms
   - Discord [https://t.co/wrwNl9yKFv](https://t.co/wrwNl9yKFv)
   - Twitter [https://twitter.com/OpenDataforWeb3](https://twitter.com/OpenDataforWeb3)
