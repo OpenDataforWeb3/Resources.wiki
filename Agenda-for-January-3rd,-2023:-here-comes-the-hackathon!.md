@@ -23,3 +23,5 @@ Critical items for the next couple of days:
 Important items for the next couple of days:
 - promotion - Twitter space, announcements, memes and more:  https://docs.google.com/document/d/1hQL81C6LJqCbUAVjDisU-Mx6TOD1_rKqz6FRBgFGjKE/edit#heading=h.rehycxswzzk
 - reference stack - example of how to use for example TrueBlocks w/ RPC of Pocket Network 
+- clean up hackathon site
+- schedule for dropping into the discord - and helping out
