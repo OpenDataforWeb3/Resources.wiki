@@ -16,6 +16,7 @@ Hackathon structure:
 
 Critical items for the next couple of days:
 - FAQs - need how-to for Ocean & Pocket -> & really TrueBlocks
+   - f get logs?  not good enough - without an index - so they are querying by scanning the blocks
 - Bounties - will need to create these on our Github and publish via the hackathon site (Gitcoin)
 - Details on Legos - which algorithms are we going to emphasize are useful to participants
 - Web site - almost "there" - final tweaks
