@@ -3,7 +3,7 @@
 - [Project](/OpenDataforWeb3/Landscape/)
   - [How to Contribute](https://github.com/OpenDataforWeb3/Landscape/blob/main/CONTRIBUTING.md)
   - [Current Project Work](https://github.com/orgs/OpenDataforWeb3/projects/1)
-  - [Data Builder hackathon notes and tips](https://github.com/OpenDataforWeb3/Resources/wiki/Data-Builder-Hackathon-Notes/_edit)
+  - [Data Builder hackathon notes and tips](https://github.com/OpenDataforWeb3/Resources/wiki/Data-Builder-Hackathon-Notes-and-Tips)
 
 - Comms
   - Discord [https://t.co/wrwNl9yKFv](https://t.co/wrwNl9yKFv)
