@@ -2,10 +2,18 @@ Agenda:
 - good hackathon awareness
 - hackathon participation - not as strong yet
     - why?
+    -> actually some metrics are more positive then that 
 - ongoing hackathon improvements:
     - issue review
+       - > epowell101 need to do it -> and others of course
     - helping folks gain access to our Github as a member
+       - > encourage folks to join our Github
+       - > we could also use Orbit or something else -> or Discord BOT -> hello and have you starred & did you know you could join?
+           - could point them to the ReadMe -> and the contributing doc - bullets or paragraph
+           - sort of a newsletter but more directed - remind them they can get paid as well
+           - hackathon tips & notes - **how can we surface this** - maybe tweaking the resources readme - to highlight tips & wiki more
     - web site
+       -> encouraging more people to participate - by creating FAQs & 
     - Ocean
     - Lego definitions & examples
     - responsiveness ftw!
