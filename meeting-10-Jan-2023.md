@@ -21,7 +21,11 @@ Agenda:
     - Ocean
        -> things are generally working - however once we made an edit it seemed to cause an issue on their end
        -> remember that users can just grab the data directly as well themselves - keep in mind that they won't want to just use the data we provide for them -> they can and should use data they can find!!!
+       -> this ties to our desire of curating a stack that we want -> **SHOULD we do a blog on this asap** 
+       -> what is the right balance between the two - doing analysis - data cleaning & visualization 
     - Lego definitions & examples
+       -> an example & office hours & a list of examples is in flight (finally)
+       -> python package -> to a script -> other approach - need this ASAP -> package management - could we use pypi for packaging?
     - responsiveness ftw!
     - other
 - organization work
