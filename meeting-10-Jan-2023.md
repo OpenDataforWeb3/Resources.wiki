@@ -1,0 +1,15 @@
+Agenda:
+- good hackathon awareness
+- hackathon participation - not as strong yet
+    - why?
+- ongoing hackathon improvements:
+    - issue review
+    - helping folks gain access to our Github as a member
+    - web site
+    - Ocean
+    - Lego definitions & examples
+    - responsiveness ftw!
+    - other
+- organization work
+    - medium term plan
+    - voting for the hackathon
