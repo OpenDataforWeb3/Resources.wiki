@@ -32,3 +32,5 @@ Agenda:
     - medium term plan
     - Kamu as an example project that is giving feedback on what we could help
     - voting for the hackathon
+- before the end of the hackathon - we can discuss the next hackathon & other plans 
+    - feels important but not (yet) urgent -> we cannot drop it and yet it tends to get deprioritized for the fire of the day (epowell editorial)
