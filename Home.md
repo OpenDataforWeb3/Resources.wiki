@@ -15,6 +15,7 @@
   - Meet every Tuesday 6:30am PT on the ODC discord meeting room 1
   - Twitter spaces - usually Thursday am at 7:00am PT with interesting projects and other OpenData subjects - check our Twitter
 - Research
+  - [Landscape of useful projects](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/landscape.md)
   - [DAO Governance Solutions](DAO-Governance-Solutions.md)
   - [Researching web3 alternatives to YouTube](https://github.com/OpenDataforWeb3/Landscape/wiki/Researching-web3-alternatives-to-YouTube/_edit)
   - [FAQ](https://github.com/OpenDataforWeb3/Landscape/wiki/FAQ/_edit)
