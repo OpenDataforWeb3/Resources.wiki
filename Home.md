@@ -5,6 +5,7 @@
   - [Current Project Work - including Issues Hackathon Participants can help with](https://github.com/orgs/OpenDataforWeb3/projects/1)
   - [Data Builder hackathon notes and tips](https://github.com/OpenDataforWeb3/Resources/wiki/Data-Builder-Hackathon-Notes-and-Tips)
   - [OFFICE HOURS - DataBuilders Hackathon](https://github.com/OpenDataforWeb3/Resources/wiki/Office-Hours!)
+  - [Criteria for selection of initial governance]()
 
 - Comms
   - Discord [https://t.co/wrwNl9yKFv](https://t.co/wrwNl9yKFv)
