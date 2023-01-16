@@ -7,6 +7,8 @@ Hackathon:
 - casual ambassadors program
    - the list - 
    - DMs from Discord
+- office hours
+   - [https://github.com/OpenDataforWeb3/Resources/wiki/Office-Hours!](https://github.com/OpenDataforWeb3/Resources/wiki/Office-Hours!)
 - Twitter Spaces
    - sharing them via podcasts
    - "all star" - get them ALL to promote
