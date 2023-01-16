@@ -1,5 +1,7 @@
 # Overview
 
+One of the primary efforts of the OpenData Community - in addition to hackathons - is a living Landscape of decentralized solutions for use by web3 data analysts and developers. [Landscape of useful projects](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/landscape.md)
+
 - [Project](/OpenDataforWeb3/Landscape/)
   - [How to Contribute](https://github.com/OpenDataforWeb3/Landscape/blob/main/CONTRIBUTING.md)
   - [Current Project Work - including Issues Hackathon Participants can help with](https://github.com/orgs/OpenDataforWeb3/projects/1)
