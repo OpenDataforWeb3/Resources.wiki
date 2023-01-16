@@ -1,0 +1,16 @@
+**Context:  **The ODC was spawned by FDD, a workgroup within Gitcoin.  The strategic imperative for Gitcoin and FDD was to further decentralize the work of gathering and analyzing data to find and counter Sybils.  
+
+In addition, FDD recognized that many projects including FDD were "reinventing the wheel"; for example, a large number of projects have been:
+* creating playbooks or opinionated stacks
+* curating data sets
+* finding and providing feedback and support to decentralized data and analysis projects
+* attracting and training data analysts, including web2 experienced analysts
+* assessing useful algorithms and data preparation and analysis to use in identifying Sybil attacks
+* gathering requirements from round operators, those performing airdrops, and communities and others that are often attacked by Sybils
+
+Out of this desire to further decentralize itself while addressing in an open way many common problems (and problems with the commons) was born the OpenData Community.
+
+This brief document is intended to specify which activities are more likely to be the primary responsibility and focus of the ODC versus which are more likely to be the primary responsibility and focus of the FDD.  In practice - many members of the FDD are active in the ODC and vise versa.  Cross-pollination of techniques and team members is valuable to both organizations and communities.  Also, this is a working document as an exercise to help both organizations and their stakeholders understand their relative areas of emphasis.  This document is NOT intended to ever close off any initiative by any individual or team in either community.
+
+| Task or project |  Gitcoin FDD  |   OpenData Community  |
+|-----------------|---------------|-----------------------|
