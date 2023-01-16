@@ -29,7 +29,7 @@ There has been considerable research performed on the ODC channels.  What became
 
 Here are those criteria as I see them - for feedback:
 
-**1.  Hit the date - use something for the ongoing January hackathon  **
+**1.  Hit the date - use something for the ongoing January hackathon**
 - By early February we need something that enables us to fairly vote on hackathon submissions.
 
 **2.  Earned voting power** 
