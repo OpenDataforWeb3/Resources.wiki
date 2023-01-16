@@ -1,5 +1,5 @@
 my notes from today's website publishing meeting (plz add what i got wrong/missed):
-- Attending: <@234051561649733632>, <@737021062059130988> , <@940390300910776321> , <@955703121718435920> , <@968390919470608384> , <@795853980752281600> , regrets <@713239890770395237> 
+- Attending: poupou, Gray, Stefi_says, sarob, baoki, epowell101, regrets spacet 
 - Sean talked about https://github.com/OpenDataforWeb3/Resources/issues/67. Starting with a PR needs a publish label and the webpage metadata will need to be added to the resources docs, blog files. As time permits, the cleaner method of automating the metadata and grouping changes will be implemented around early to mid feb.
 - Sean then talked about https://github.com/OpenDataforWeb3/Resources/issues/66. Baokiddy wants to spin up a how to session on this with Sean in the near future. First, she wants to bring up how we should manage spaces and casting from an organization communication strategy as the next Tuesday meeting. 
 - We decided to continue this website publishing focused meeting. It has been added to the calendar 7am PT Fridays. 
