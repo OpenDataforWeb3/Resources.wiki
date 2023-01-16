@@ -1,15 +1,17 @@
 # Overview
 
-One of the primary efforts of the OpenData Community - in addition to hackathons - is a living Landscape of decentralized solutions for use by web3 data analysts and developers. [Landscape of useful projects](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/landscape.md)
+One of the primary efforts of the OpenData Community - in addition to hackathons - is a living Landscape of decentralized solutions for use by web3 data analysts and developers. 
 
-- [Project](/OpenDataforWeb3/Landscape/)
+[Landscape of useful projects](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/landscape.md)
+
+- Project
   - [How to Contribute](https://github.com/OpenDataforWeb3/Landscape/blob/main/CONTRIBUTING.md)
   - [Current Project Work - including Issues Hackathon Participants can help with](https://github.com/orgs/OpenDataforWeb3/projects/1)
   - [Data Builder hackathon notes and tips](https://github.com/OpenDataforWeb3/Resources/wiki/Data-Builder-Hackathon-Notes-and-Tips)
   - [OFFICE HOURS - DataBuilders Hackathon](https://github.com/OpenDataforWeb3/Resources/wiki/Office-Hours!)
   - [Criteria for selection of initial governance](https://github.com/OpenDataforWeb3/Resources/wiki/Governance-for-the-ODC:-a-living-document---judging-the-hackathon-hackathon)
 
-- Comms
+- Communications 
   - Discord [https://t.co/wrwNl9yKFv](https://t.co/wrwNl9yKFv)
   - Twitter [https://twitter.com/OpenDataforWeb3](https://twitter.com/OpenDataforWeb3)
   - [Web version of Events Calendar](https://calendar.google.com/calendar/embed?src=698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932%40group.calendar.google.com&ctz=America%2FLos_Angeles)
