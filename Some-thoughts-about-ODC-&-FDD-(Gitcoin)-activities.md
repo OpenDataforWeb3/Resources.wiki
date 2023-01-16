@@ -12,5 +12,6 @@ Out of this desire to further decentralize itself while addressing in an open wa
 
 This brief document is intended to specify which activities are more likely to be the primary responsibility and focus of the ODC versus which are more likely to be the primary responsibility and focus of the FDD.  In practice - many members of the FDD are active in the ODC and vise versa.  Cross-pollination of techniques and team members is valuable to both organizations and communities.  Also, this is a working document as an exercise to help both organizations and their stakeholders understand their relative areas of emphasis.  This document is NOT intended to ever close off any initiative by any individual or team in either community.
 
-| Task or project |  Gitcoin FDD  |   OpenData Community  |
-|-----------------|---------------|-----------------------|
+| Task or project            |  Gitcoin FDD  |   OpenData Community  |  Explanation                                                     |
+|----------------------------|---------------|-----------------------|-------------------------------------------------------------------
+| Find projects              |      meh      |         YES           | ODC sees useful projects as a primary persona to curate & support|
