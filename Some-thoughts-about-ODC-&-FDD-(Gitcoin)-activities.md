@@ -15,6 +15,5 @@ This brief document is intended to specify which activities are more likely to b
 | Task or project            |  Gitcoin FDD  |   OpenData Community  |  Explanation                                                           |
 |----------------------------|---------------|-----------------------|------------------------------------------------------------------------
 | Find projects              |   ad-hoc      |         YES           | ODC sees useful projects as a primary persona to curate & support      |
-----------------------------------------------------------------------------------------------------------------------------------------------
 | Run a node or nodes        | for analysis  |         YES           | Both may run nodes; ODC intends to focus on access & decentralization
 ----------------------------------------------------------------------------------------------------------------------------------------------|
