@@ -1,4 +1,4 @@
-**Context:  **The ODC was spawned by FDD, a workgroup within Gitcoin.  The strategic imperative for Gitcoin and FDD was to further decentralize the work of gathering and analyzing data to find and counter Sybils.  
+**Context:** The ODC was spawned by FDD, a workgroup within Gitcoin.  The strategic imperative for Gitcoin and FDD was to further decentralize the work of gathering and analyzing data to find and counter Sybils.  
 
 In addition, FDD recognized that many projects including FDD were "reinventing the wheel"; for example, a large number of projects have been:
 * creating playbooks or opinionated stacks
