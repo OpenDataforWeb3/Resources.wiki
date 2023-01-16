@@ -20,6 +20,7 @@ One of the primary efforts of the OpenData Community - in addition to hackathons
   - Meet every Tuesday 6:30am PT on the ODC discord meeting room 1 (unless moved - pls check calendar)
   - Twitter spaces - usually Thursday am at 7:00am PT with interesting projects and other OpenData subjects - check our Twitter
 - Research
+  - [judging-the-hackathon-hackathon](https://github.com/OpenDataforWeb3/Resources/wiki/Governance-for-the-ODC%3A-a-living-document-for-judging-the-hackathon-hackathon/_edit)
   - [Landscape of useful projects](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/landscape.md)
   - [DAO Governance Solutions](DAO-Governance-Solutions.md)
   - [Researching web3 alternatives to YouTube](https://github.com/OpenDataforWeb3/Landscape/wiki/Researching-web3-alternatives-to-YouTube/_edit)
