@@ -87,10 +87,6 @@ Some examples of the types of demos that could be included are:
 
 # FAQs and tips
 
-## Frequently Asked Questions about the usage of Ocean Protocol and the Pocket Network in data projects
-These FAQs can include questions about setting up the development environment, creating and publishing data assets, consuming data assets, and building data-driven applications
-## Tips for using Ocean Protocol and the Pocket Network in data projects
-These tips can include best practices for designing data models and schemas, encrypting and packaging data, setting access controls and pricing, and building data-driven applications.
 
 ## FAQs:
 The FAQs section would provide answers to common questions about using Ocean Protocol and the Pocket Network in data projects. These FAQs would be organized by topic and would be easy to find. Some examples of the types of questions that could be included in the FAQs section are:
