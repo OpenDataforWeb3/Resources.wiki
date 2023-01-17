@@ -98,8 +98,45 @@ It's important to note that the test tokens that you mint will only be usable on
 Once you have created a wallet and obtained test tokens, you can use them to perform actions such as buying and selling data assets on the Ocean Protocol network
 
 ## Configuring the Pocket Network for use with Ocean Protocol:
-Explanation of how to set up a local Pocket Network node. This can be done by following the instructions on the Pocket Network website.
-Information on how to configure Ocean Protocol to use the Pocket Network for data access. This can be done by setting the appropriate variables in the Ocean Protocol configuration file.
+
+The Pocket Network is a decentralized infrastructure for data access that enables Ocean Protocol to access data from different sources and perform actions such as querying, buying and selling data.
+### Setting up a local Pocket Network node:
+
+* To set up a local Pocket Network node, you need to follow the instructions on the Pocket Network website (https://docs.pokt.network/)
+* You will need to install the Pocket CLI, create a Pocket Network node, and configure it to connect to the test network.
+* Once you have set up a local Pocket Network node, you will need to configure Ocean Protocol to use it for data access.
+
+### Configuring Ocean Protocol to use the Pocket Network:
+
+* To configure Ocean Protocol to use the Pocket Network for data access, you need to set the appropriate variables in the Ocean Protocol configuration file.
+* You will need to set the network variable to the endpoint of your Pocket Network node and set the pokt variable to true.
+
+`{`
+
+`    "network": "http://localhost:8080",`
+
+`    "pokt": true`
+
+`}`
+
+
+* You will also need to configure the Ocean.js library to use the Pocket Network for data access by passing in the appropriate configuration when instantiating the library.
+
+`const Ocean = require("@oceanprotocol/ocean.js");`
+
+`const ocean = new Ocean.getInstance({`
+
+`    network: "http://localhost:8080",`
+
+`    pokt: true`
+
+`});`
+
+* Once you have configured Ocean Protocol to use the Pocket Network, you can perform actions such as querying data and buying data assets using the Pocket Network.
+
+It's important to note that the Pocket Network is a decentralized infrastructure that allows for data access, so it can access data from different sources, it does not store data by itself. Therefore, you will need to make sure that you have data assets uploaded to the test network in order to test the data access using the Pocket Network.
+
+Also, it's important to note that the Pocket Network is still in beta version and the API may change in the future. So, it's good to keep an eye on the updates of the Pocket Network and adjust the configuration accordingly.
 
 # Creating and publishing data assets:
 
