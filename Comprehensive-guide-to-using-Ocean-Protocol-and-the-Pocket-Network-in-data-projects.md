@@ -26,12 +26,76 @@ It is important to use compatible versions of Node.js and Docker with Ocean Prot
 
 
 ## Setting up a local Ocean Protocol test network:
-Explanation of how to set up a local Ocean Protocol test network using the Ocean Protocol command-line interface (CLI). This can be done by running the command "ocean-cli network create" in the terminal, which will generate a configuration file that you can use to connect to the test network.
-Information on how to connect to a test network using the Ocean Protocol Javascript library. This can be done by instantiating the Ocean.js library and passing in the configuration file as a parameter.
+Setting up a local Ocean Protocol test network allows you to test your data assets and smart contracts on a local environment before deploying them to the main network.
+### Using the Ocean Protocol CLI:
+
+* First, you need to have the Ocean Protocol CLI installed. You can install it by running the command "npm install -g ocean-cli" in the terminal.
+* Once the CLI is installed, you can create a local test network by running the command "ocean-cli network create" in the terminal. This command will create a new directory with a configuration file that you can use to connect to the test network.
+* To start the test network, navigate to the directory where the configuration file is located and run the command "ocean-cli network start".
+* To stop the network, you can run the command "ocean-cli network stop"
+* To check the status of the network, you can run the command "ocean-cli network status".
+
+### Using the Ocean.js library:
+
+* First, you need to have the Ocean.js library installed in your project. You can install it by running the command "npm install @oceanprotocol/ocean.js" in the terminal.
+* Once the library is installed, you can connect to the test network by instantiating the Ocean.js library and passing in the configuration file as a parameter.
+
+`const Ocean = require("@oceanprotocol/ocean.js");`
+
+`const ocean = new Ocean.getInstance({`
+
+`    network: "localhost",`
+
+`    config: require("./config.json")`
+
+`});`
+
+
+* After connecting to the test network, you can use the library's functions to interact with the network and perform actions such as querying data and creating assets.
+
+It's important to note that the test tokens that you mint will only be usable on the local test network, and the data that you upload will only be accessible on the local test network. To interact with the main network, you will need to connect to it using the appropriate configuration.
+
 
 ## Creating a wallet and obtaining test tokens:
-Instructions on how to create a wallet using the Ocean Protocol CLI or the Ocean.js library. This can be done by running the command "ocean-cli wallet create" or by using the Ocean.js library's "createWallet()" function.
-Information on how to obtain test tokens for use on the test network. This can be done by running the command "ocean-cli tokens mint" or by using the Ocean.js library's "mintTokens()" function.
+
+Creating a wallet and obtaining test tokens is an important step before being able to interact with the Ocean Protocol network and perform actions such as buying and selling data assets.
+### Creating a wallet:
+
+1. Using the Ocean Protocol CLI:
+* To create a wallet using the Ocean Protocol CLI, you can run the command "ocean-cli wallet create" in the terminal. This command will generate a new wallet and print the address and private key of the wallet to the console.
+* You can also import an existing wallet by running the command "ocean-cli wallet import" and providing the private key of the wallet.
+
+2. Using the Ocean.js library:
+* To create a wallet using the Ocean.js library, you can use the "createWallet()" function.
+
+`const wallet = await ocean.accounts.create();`
+
+`console.log(wallet);`
+
+* You can also import an existing wallet by using the "importAccount()" function and providing the private key of the wallet.
+
+`const wallet = await ocean.accounts.importAccount(privateKey);`
+
+`console.log(wallet);`
+
+### Obtaining test tokens:
+
+1. Using the Ocean Protocol CLI:
+* To obtain test tokens for use on the test network, you can run the command "ocean-cli tokens mint" in the terminal. This command will mint a specified amount of test tokens and transfer them to the wallet address.
+* For example, to mint 1000 test tokens, you can run the command "ocean-cli tokens mint --amount 1000 --address <wallet_address>"
+
+2. Using the Ocean.js library:
+* To obtain test tokens for use on the test network, you can use the "mintTokens()" function.
+
+`const mintedTokens = await ocean.tokens.mint(wallet.address, 1000);`
+
+`console.log(mintedTokens);`
+
+* Where 1000 is the amount of test tokens you want to mint and wallet.address is the address of the wallet you want to mint the tokens to.
+
+It's important to note that the test tokens that you mint will only be usable on the local test network and cannot be used on the main network.
+
+Once you have created a wallet and obtained test tokens, you can use them to perform actions such as buying and selling data assets on the Ocean Protocol network
 
 ## Configuring the Pocket Network for use with Ocean Protocol:
 Explanation of how to set up a local Pocket Network node. This can be done by following the instructions on the Pocket Network website.
