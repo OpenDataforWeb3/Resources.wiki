@@ -141,20 +141,202 @@ Also, it's important to note that the Pocket Network is still in beta version an
 # Creating and publishing data assets:
 
 ## Defining the data model and schema for your data assets:
-Explanation of how to define the data model and schema for your data assets using JSON Schema. This can be done by creating a JSON file that defines the structure and rules of the data.
-Information on best practices for designing data models and schemas. This can include things like keeping the data model and schema simple, making sure the data is easy to understand and use, and making sure the schema is strict enough to ensure that the data is valid.
+
+Defining the data model and schema for your data assets is an important step in creating and publishing data assets on the Ocean Protocol network.
+### Creating a JSON Schema:
+
+* JSON Schema is a specification for defining the structure and rules of a JSON document. It is used to validate the data and ensure that it is in the correct format.
+* To create a JSON Schema for your data assets, you will need to create a JSON file that defines the structure and rules of the data.
+* The schema should include information about the data types, properties, and constraints of the data.
+* You can use a JSON Schema generator tool to generate the schema based on your data.
+
+### Best Practices:
+
+* Keep the data model and schema simple: A simple data model and schema will be easier to understand and use.
+* Make sure the data is easy to understand and use: The data should be easy to read and understand by humans.
+* Make sure the schema is strict enough to ensure that the data is valid: The schema should be strict enough to ensure that the data is valid, but not too strict that it becomes difficult to use the data.
+* Use standard data types and properties: Use standard data types and properties as much as possible.
+* Keep the schema modular: You can split the schema into smaller modules to make it more manageable.
+
+It's important to note that JSON Schema is a widely used standard, but there are other alternatives such as Protocol Buffer. You can choose the one that fits your needs.
+
+Once you have defined the data model and schema for your data assets, you can use them to validate the data and ensure that it is in the correct format before publishing it on the Ocean Protocol network.
 
 ## Encrypting and packaging the data:
-Instructions on how to encrypt and package data for use on the Ocean Protocol network. This can be done by using a library such as AES-JS to encrypt the data, and then packaging it into a format such as JSON or CSV.
-Information on different encryption methods and which one to choose. This can include symmetric encryption methods like AES or RSA, and the pros and cons of each.
+Encrypting and packaging the data is an important step in creating and publishing data assets on the Ocean Protocol network. The data must be encrypted to ensure that it is secure and can only be accessed by authorized users.
+### Encrypting the data:
+
+* To encrypt the data, you can use a library such as AES-JS. AES-JS is a library that provides AES encryption for JavaScript.
+* AES is a symmetric encryption method, which means that the same key is used for both encryption and decryption.
+* To encrypt the data using AES-JS, you will need to generate a key and an initialization vector (IV), and then use these to encrypt the data.
+
+`const AES = require("aes-js");`
+
+`const key = AES.utils.hex.toBytes("6368616e676520746869732070617373");`
+
+`const iv = AES.utils.hex.toBytes("6368616e676520746869732070617373");`
+
+`const text = "Hello Ocean";`
+
+`const textBytes = AES.utils.utf8.toBytes(text);`
+
+`const aesCtr = new AES.ModeOfOperation.ctr(key, new AES.Counter(iv));`
+
+`const encryptedBytes = aesCtr.encrypt(textBytes);`
+
+`const encryptedHex = AES.utils.hex.fromBytes(encryptedBytes);`
+
+`console.log(encryptedHex);`
+
+
+### Packaging the data:
+
+* Once the data is encrypted, it needs to be packaged into a format such as JSON or CSV.
+* The data can be packaged into a JSON file that contains the encrypted data, the schema, and the metadata.
+* This file can be used to register the data asset on the Ocean Protocol network.
+
+### Encryption methods:
+
+* Symmetric encryption methods such as AES are fast and efficient but the same key is used for both encryption and decryption, so the key must be kept secret.
+* Asymmetric encryption methods such as RSA use a public key for encryption and a private key for decryption.
+* RSA is more secure, but it is also slower and requires more computational power.
+
+It is important to consider the type of data you are encrypting and the level of security required when choosing an encryption method. In general, symmetric encryption methods are suitable for encrypting large amounts of data, while asymmetric encryption methods are better for encrypting small amounts of data such as keys and certificates.
+
+It's also important to note that when you're encrypting data, you also need to consider the key management, you should use a secure and reliable key management system to ensure that the key is kept safe and can be easily accessed by authorized users.
+
+Encryption and packaging the data assets is a crucial step in the process of creating and publishing data assets on the Ocean Protocol network, it ensures that the data is secure and can only be accessed by authorized users.
 
 ## Creating metadata and registering the data assets on the Ocean Protocol network:
-Explanation of how to create metadata for your data assets using the Ocean.js library. This can be done by creating a JSON file that contains information about the data asset, such as its name, description, and pricing.
-Instructions on how to register the data assets on the Ocean Protocol network. This can be done by using the Ocean.js library's "registerAsset()" function and passing in the metadata and data files.
+Creating metadata and registering the data assets on the Ocean Protocol network is an important step in creating and publishing data assets.
+### Creating metadata:
+
+* Metadata is a set of information that describes the data asset, such as its name, description, and pricing.
+* To create metadata for your data assets, you can create a JSON file that contains the information about the data asset.
+* The metadata should include information such as the name, description, and pricing of the data asset.
+* The metadata can also include information about the access controls and the schema of the data asset.
+
+`const metadata = {`
+  `name: "Ocean Data",`
+  `description: "Ocean data for research",`
+  `pricing: {`
+    `price: 0.1,`
+    `currency: "OCEAN"`
+  `},`
+  `accessControl: {`
+    `rules: [`
+      `{`
+        `address: "0x1234567890",`
+        `role: "consumer"`
+      `}`
+    `]`
+  `},`
+  `schema: {`
+    `$schema: "http://json-schema.org/schema#",`
+    `type: "object",`
+    `properties: {`
+      `temperature: {`
+        `type: "number"`
+      `},`
+      `location: {`
+        `type: "string"`
+      `}`
+    `},`
+    `required: ["temperature", "location"]`
+  `}`
+`};`
+
+### Registering the data assets:
+
+* To register the data assets on the Ocean Protocol network, you can use the Ocean.js library's "registerAsset()" function.
+* The "registerAsset()" function takes in the metadata and data files as parameters.
+* The data files should be encrypted and packaged in a format such as JSON or CSV before passing it to the "registerAsset()" function.
+
+`const Ocean = require("@oceanprotocol/ocean.js").Ocean;`
+`const ocean = new Ocean();`
+
+`const data = {`
+  `temperature: 23,`
+  `location: "Berlin"`
+`};`
+
+`const dataFile = {`
+  `data: data,`
+  `path: "data.json"`
+`};`
+
+`ocean.assets`
+  `.register(metadata, [dataFile])`
+  `.then((response) => {`
+    `console.log(response);`
+  `})`
+  `.catch((error) => {`
+    `console.log(error);`
+  `});`
+
+In this example, the metadata, data and the data file path are passed as parameters to the "registerAsset()" function, this function will register the data asset on the Ocean Protocol network.
+
+It is important to note that the data must be encrypted and packaged in a format such as JSON or CSV before it can be registered on the Ocean Protocol network, this ensures the security of the data and it can only be accessed by authorized users.
 
 ## Setting access controls and pricing for data assets:
-Explanation of how to set access controls and pricing for your data assets using the Ocean.js library. This can be done by setting certain parameters in the metadata file, such as the access control rules and the pricing model.
-Information on best practices for access controls and pricing. This can include things like making sure the access controls are strict enough to protect the data, but not too strict that it becomes difficult for legitimate users to access the data, and pricing the data in a way that is fair to both the data owner and the data consumer.
+
+Setting access controls and pricing for data assets is an important step in creating and publishing data assets on the Ocean Protocol network.
+### Setting access controls:
+
+* Access controls are used to control who has access to the data asset and what they can do with it.
+* The Ocean.js library allows you to set access controls by including an "accessControl" object in the metadata file.
+* The "accessControl" object should include "rules" which are an array of objects that specify the address of the user and their role.
+
+`const metadata = {`
+  `name: "Ocean Data",`
+  `description: "Ocean data for research",`
+  `pricing: {`
+    `price: 0.1,`
+    `currency: "OCEAN"`
+  `},`
+  `accessControl: {`
+    `rules: [`
+      `{`
+        `address: "0x1234567890",`
+        `role: "consumer"`
+      `},`
+      `{`
+        `address: "0x0987654321",`
+        `role: "provider"`
+      `}`
+    `]`
+  `},`
+  `...`
+`};`
+
+In this example, the "accessControl" object includes "rules" array with two objects, the first object specifies that the address "0x1234567890" has a "consumer" role and the second object specifies that the address "0x0987654321" has a "provider" role.
+### Setting pricing:
+
+* Pricing is used to determine how much a user needs to pay to access the data asset.
+* The Ocean.js library allows you to set pricing by including a "pricing" object in the metadata file.
+* The "pricing" object should include the "price" and "currency" of the data asset.
+
+`const metadata = {`
+  `name: "Ocean Data",`
+  `description: "Ocean data for research",`
+  `pricing: {`
+    `price: 0.1,`
+    `currency: "OCEAN"`
+  `},`
+  `...`
+`};`
+
+In this example, the "pricing" object includes the price of 0.1 and the currency is "OCEAN", this means that a user needs to pay 0.1 OCEAN to access the data asset.
+### Best practices:
+
+* It is important to make sure that the access controls are strict enough to protect the data, but not too strict that it becomes difficult for legitimate users to access the data.
+* It is also important to consider the different use cases for the data, and to set different access controls and pricing accordingly.
+* For example, a data set used for research purposes may have different access controls and pricing than a data set used for commercial purposes.
+* Additionally, it is important to be transparent and clear about the access controls and pricing for the data asset, so users know what they are getting and what to expect.
+* When it comes to pricing, it is important to set a fair price for the data asset that is fair to both the data owner and the data consumer.
+* This can be achieved by considering the value of the data, the costs of maintaining and updating the data, and the competition in the market.
+* It is also important to consider the currency in which the data is being sold, and to ensure that it is a widely accepted and stable currency.
+* Overall, it is important to strike a balance between protecting the data and making it accessible to legitimate users, and setting a fair price for the data that is beneficial for both the data owner and consumer.
 
 ## Monitoring and updating the data assets:
 Instructions on how to monitor and update your data assets using the Ocean.js library. This can be done by using the library's "getAsset()" function to check the status of the asset and make any necessary updates.
