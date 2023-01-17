@@ -1,8 +1,29 @@
 # Setting up your development environment:
 
 ## Installing the necessary software and dependencies (e.g. Node.js, Docker):
-Detailed instructions on how to install Node.js and Docker on various operating systems, including Windows, Mac and Linux.
-Information on which versions of Node.js and Docker are compatible with Ocean Protocol and the Pocket Network. This can be found in the documentation of the specific version of Ocean Protocol and the Pocket Network that you are using.
+Before setting up a local Ocean Protocol test network, it is necessary to install the necessary software and dependencies, including Node.js and Docker.
+### Installing Node.js:
+
+1. On Windows:
+Download the installer from the official Node.js website (https://nodejs.org/) and run it. Follow the prompts to complete the installation.
+2. On Mac:
+You can use a package manager like Homebrew to install Node.js. Open a terminal and run the command "brew install node".
+3. On Linux:
+The recommended way of installing Node.js on Linux is through a package manager. For example, on Ubuntu, you can use the command "sudo apt-get install nodejs" to install it.
+
+### Installing Docker:
+
+1. On Windows:
+Download the installer from the official Docker website (https://www.docker.com/products/docker-desktop) and run it. Follow the prompts to complete the installation.
+2. On Mac:
+Download the installer from the official Docker website (https://www.docker.com/products/docker-desktop) and run it. Follow the prompts to complete the installation.
+3. On Linux:
+The recommended way of installing Docker on Linux is through a package manager. For example, on Ubuntu, you can use the command "sudo apt-get install docker" to install it.
+
+### Compatible versions:
+
+It is important to use compatible versions of Node.js and Docker with Ocean Protocol and the Pocket Network. The specific version compatibility can be found in the documentation of the specific version of Ocean Protocol and the Pocket Network that you are using. It's recommended to use the latest stable version of Node.js and Docker for best compatibility.
+
 
 ## Setting up a local Ocean Protocol test network:
 Explanation of how to set up a local Ocean Protocol test network using the Ocean Protocol command-line interface (CLI). This can be done by running the command "ocean-cli network create" in the terminal, which will generate a configuration file that you can use to connect to the test network.
