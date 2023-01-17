@@ -16,9 +16,12 @@ I would start by interviewing a person using a aftermarket microphone (and a dec
 
 # Sound / Video engineering 
 
-Using macOS iMovie, we can typically 
+<img width="1275" alt="image" src="https://user-images.githubusercontent.com/1191994/212783853-f7b90704-a9ef-426a-96cd-cce4928d5dcd.png">
 
-I created a jingle, header, footer, cropped recordings, and published. It took about an 1-2 hours each week to do the work including doing the interviews. If we do this as a team, a cast can be published with little effort. 
+Using macOS iMovie, a one hour source file can be turned around as a cast in about 1-4 hours depending on the original sound quality and if you need to edit out sections of content 
+
+I created a jingle using the iPhone application Medly. Any music making app will do. I reviewed a few popular podcasts intro music and then spent about an hour fiddling with the app. A few reviews with a small audience and done. 
+, header, footer, cropped recordings, and published. It took about an 1-2 hours each week to do the work including doing the interviews. If we do this as a team, a cast can be published with little effort. 
 
 We can start simple, just copying from one place to another. As the reach grows, the audience expectations of a professional polish become higher. 
 
