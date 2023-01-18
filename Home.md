@@ -27,3 +27,4 @@ One of the primary efforts of the OpenData Community - in addition to hackathons
   - [FAQ](https://github.com/OpenDataforWeb3/Landscape/wiki/FAQ/_edit)
   - [Badging solutions](https://github.com/OpenDataforWeb3/Landscape/wiki/Badging-Solutions)
   - [Cool new stuff in web3 that we can leverage](https://github.com/OpenDataforWeb3/Landscape/wiki/❄%EF%B8%8FCool-new-stuff-in-web3-that-we-can-leverage)
+  - Gitcoin FDD Github including useful Lego docs with more to come: [https://github.com/Fraud-Detection-and-Defense](https://github.com/Fraud-Detection-and-Defense) 
