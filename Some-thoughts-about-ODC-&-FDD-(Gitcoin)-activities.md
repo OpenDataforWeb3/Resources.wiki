@@ -17,4 +17,6 @@ This brief document is intended to specify which activities are more likely to b
 | Find projects              |   ad-hoc      |         YES           | ODC sees useful projects as a primary persona to curate & support      |
 | Run a node or nodes        | for analysis  |         YES           | Both may run nodes; ODC intends to focus on access & decentralization  |
 | Fund new projects          | unlikely      |         YES           | The ODC intends to use something like the Grants Stack from Gitcoin    |
-| Currate a "best stack"     | unlikely      |         YES           | A basic function of the ODC is for the broader community to currate a stack |
+| Currate a "best stack"     | unlikely      |         YES           | A basic function of the ODC is for the broader community to curate a stack |
+| Hackathons                 | unlikely      |         YES           | Perhaps obvious - a cadence of hackathons from ODC                     |
+| Anti Sybil Services        | likely        |        unlikely       | The FDD is pulled into service engagements frequently - it may start charging for them such as via grants and otherwise; the ODC does not intend to start a services org |
