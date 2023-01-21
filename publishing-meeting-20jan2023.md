@@ -1,0 +1,6 @@
+- attending: baoki, curiousrabbit, epowell101, gray, PouPou, sarob, zen
+- sarob Review https://github.com/OpenDataforWeb3/Resources/issues/73
+- sarob Review https://github.com/OpenDataforWeb3/Resources/pull/78
+- sarob will pin a new version of the web workflow to website discord channel, and work on a doc version for ops
+- sarob will push a ops/casting.md doc
+- …
