@@ -17,7 +17,9 @@ One of the primary efforts of the OpenData Community - in addition to hackathons
   - [Web version of Events Calendar](https://calendar.google.com/calendar/embed?src=698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932%40group.calendar.google.com&ctz=America%2FLos_Angeles)
   - Subscribe to the Events Calendar by adding [this URL](https://calendar.google.com/calendar/ical/698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932%40group.calendar.google.com/public/basic.ics) to gcal. Instructions can be [found here](https://support.google.com/calendar/answer/37100?hl=en&co=GENIE.Platform%3DDesktop&oco=1).
 - Meetings
-  - Meet every Tuesday 6:30am PT on the ODC discord meeting room 1 (unless moved - pls check calendar)
+  - General meet every Tuesday 6:30am PT, ODC discord meeting room 1 (unless moved - pls check calendar)
+  - Engineering meet every Thursday 7am PT, ODC discord meeting room 1
+  - Publishing meet every Friday 7am PT, ODC discord meeting room 1
   - Twitter spaces - usually Thursday am at 7:00am PT with interesting projects and other OpenData subjects - check our Twitter
 - Research
   - [judging-the-hackathon-hackathon](https://github.com/OpenDataforWeb3/Resources/wiki/Governance-for-the-ODC%3A-a-living-document-for-judging-the-hackathon-hackathon/_edit)
