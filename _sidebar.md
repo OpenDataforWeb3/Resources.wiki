@@ -1,6 +1,6 @@
 - [home](https://github.com/OpenDataforWeb3/Landscape/wiki/)
 
-- [Meeting 23 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/meeting-23-Jan-2023/_edit)
+- [Meeting 24 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/meeting-24-Jan-2023/_edit)
 - [publishing meeting 20 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/publishing-meeting-20jan2023/_edit)
 - [eng meeting 19 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/19jan-engineering-meeting/_edit)
 - [Meeting 16 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/meeting-16-Jan-2023/_edit)
