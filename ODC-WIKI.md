@@ -1,11 +1,6 @@
 # Welcome to the ODC Wiki
 
-## Project
-
-### [The Landscape](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/landscape.md)
-- One of our first projects is to create a living Landscape of decentralized solutions for use by web3 data analysts and developers. 
-
-### Hackathons
+## Hackathons
 > Our **SECOND HACKATHON** Databuilders, ends January 31st, 2023. Check out the [BOUNTIES HERE](https://gitcoin.co/hackathon/DataBuilders/)
 
 - [Data Builder hackathon notes and tips](https://github.com/OpenDataforWeb3/Resources/wiki/Data-Builder-Hackathon-Notes-and-Tips)
@@ -13,8 +8,12 @@
 - [Data Dictionary for the Hackathon](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/data-dictionary.md)
 - [Glossary of Terms](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/glossary.md)
 
-
 - Our **FIRST HACKATHON** was in October 2022. [Check out the submissions here](https://docs.google.com/spreadsheets/d/1J9KFdMi04T5FP5s7u_PoU_n_iAvtZVRGJxB_DJxaJRc/edit#gid=0)
+
+## Other Projects 
+- [The Landscape](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/landscape.md), one of our first projects is to create a living Landscape of decentralized solutions for use by web3 data analysts and developers. [Primo Data](https://primodata.org/) is another great resource
+
+
 
 ## Community Meetings
 We have several meetings throughout the week in our [ODC DICSORD](https://discord.gg/havA38Xa7q)
