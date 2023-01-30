@@ -16,7 +16,7 @@
 
 
 ## Community Meetings
-We have several meetings throughout the week in our [ODC DICSORD](https://discord.gg/havA38Xa7q)
+We have several meetings throughout the week in our [ODC DISCORD](https://discord.gg/havA38Xa7q)
 - You can find our meetings and events schedule [here in our Calendar](https://calendar.google.com/calendar/u/0/embed?src=698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932@group.calendar.google.com&ctz=America/Los_Angeles)
 
 **TLDR:**
