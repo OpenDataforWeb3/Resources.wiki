@@ -1,5 +1,6 @@
 - [home](https://github.com/OpenDataforWeb3/Landscape/wiki/)
 
+- Sharing Hackathon Results & what's next - [7 Feb 2023 meeting](https://github.com/OpenDataforWeb3/Resources/wiki/7-February-2023)
 - [Meeting 24 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/24-January-2023-meeting/_edit)
 - [publishing meeting 20 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/publishing-meeting-20jan2023/_edit)
 - [eng meeting 19 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/19jan-engineering-meeting/_edit)
