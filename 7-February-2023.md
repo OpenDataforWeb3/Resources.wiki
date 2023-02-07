@@ -9,7 +9,8 @@
 - all ODC Jedi will receive URLs to vote on Hack on the Hackathon - if you also want to vote on one of the other three - great - just let epowell101 know
 - survey capturing Hackathon feedback at 11 responses as of this AM - will tweet about it - PLEASE vote if you have not:  
    - [SURVEY](https://docs.google.com/forms/d/e/1FAIpQLSfcdFKGj0ovMqHk57ZkVRf3wfBdmMlVxajxMr6gd0xzZ6frRQ/viewform)
-- Twitter space - scheduled for Thursday the 16th at 7am Pacific / 15:00 UTC
+- Twitter space - scheduled for [Thursday the 16th at 7am Pacific / 15:00 UTC](https://twitter.com/i/spaces/1eaKbrRdbQZKX)
+
    - will invite any community members that attend up to the stage - will run through results, next steps for the community, and lessons learned from the survey
 
 ### Next steps - commitments to broader community:
