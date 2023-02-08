@@ -15,7 +15,7 @@
 
 ### Next steps - commitments to broader community:
 - Sandbox and at least an initial stack or stacks need to be live by April 1st
-- Much more on Sandbox available in this evolving PR:  [https://github.com/OpenDataforWeb3/Resources/pull/111](https://github.com/OpenDataforWeb3/Resources/pull/111)
+- Much more on Sandbox available in this evolving PR:  [https://github.com/OpenDataforWeb3/Resources/pull/122](https://github.com/OpenDataforWeb3/Resources/pull/122)
 - NOTE - high-level we are working to add value to 3 personas:  1.  Us, contributors  2.  Projects - like those emerging from Hackathons, TrueBlocks, likely Passport in the future and so on  3.  web3 projects and other sponsors  
 - April Hackathon - we will have one, likely similar themes however let's discuss as a community  
 - Founding Partners - driving towards conversations at Eth Denver - must have it sorted by mid April for independence by May 1st
