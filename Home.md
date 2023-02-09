@@ -10,10 +10,18 @@
 
 - Our **FIRST HACKATHON** was in October 2022. [Check out the submissions here](https://docs.google.com/spreadsheets/d/1J9KFdMi04T5FP5s7u_PoU_n_iAvtZVRGJxB_DJxaJRc/edit#gid=0)
 
-## Other Projects 
+## Sandbox and an Operating Stack
+> As of February 2023, our immediate priorities include: 
+* Productizing or standardizing our support for Sandbox projects 
+* Building a shared and open example decentralized data stack for analysis
+
+## Founding Partners and Sponsors
+* Gitcoin via the FDD has seeded and helped to found the OpenData Community
+* Founding Sponsors help to provide oversight and guidance to the ODC
+* Web3 stakeholders interested in protecting web3 from Sybil attacks and data centralization please get in touch
+
+## the Landscape 
 - [The Landscape](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/landscape.md), one of our first projects is to create a living Landscape of decentralized solutions for use by web3 data analysts and developers. [Primo Data](https://primodata.org/) is another great resource
-
-
 
 ## Community Meetings
 We have several meetings throughout the week in our [ODC DISCORD](https://discord.gg/havA38Xa7q)
