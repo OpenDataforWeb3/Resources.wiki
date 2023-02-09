@@ -1,7 +1,7 @@
 # Welcome to the ODC Wiki
 
 ## Hackathons
-> Our **SECOND HACKATHON** Databuilders, ends January 31st, 2023. Check out the [BOUNTIES HERE](https://gitcoin.co/hackathon/DataBuilders/)
+> Our **SECOND HACKATHON** Databuilders, ENDED January 31st, 2023. Check out the [hackathon HERE](https://gitcoin.co/hackathon/DataBuilders/)
 
 - [Data Builder hackathon notes and tips](https://github.com/OpenDataforWeb3/Resources/wiki/Data-Builder-Hackathon-Notes-and-Tips)
 - [Helpful FAQ's for the Hackathon](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/faq.md)
