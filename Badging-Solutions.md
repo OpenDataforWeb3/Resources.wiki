@@ -162,6 +162,9 @@ It could be use to automatically allow a github contributor to mint a badge.
 - approved or not under 48h
 - Regular data about the badge Name descr, svg..
 - Easy to use interface
+- Could be very useful to automatically whitelist and make available badges from automated ruled for example if someone has contributed to Ressources repo he could mint a badge
+![image](https://user-images.githubusercontent.com/108153089/219389851-7460bfb6-448a-4e65-818b-1dd0eddd1e69.png)
+
 
 ## [Mint Kudos](https://mintkudos.xyz/?redirect=/create)
 Example of Kudos use cases in the [doc](https://docs.mintkudos.xyz/use-cases/kudos-use-cases)
