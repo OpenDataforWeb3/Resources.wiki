@@ -121,3 +121,65 @@ I personally don't like their website
 [Demo video](https://www.youtube.com/watch?v=LdsJlUzrL0M&t=249s)
 
 **The fact that there is no open documentation bothers me a lot.** 
+
+# Proof of attendance protocols
+
+## [POAP](https://poap.xyz/)
+
+The most famous POAP protocol 
+
+Create a new event from [here](https://app.poap.xyz/admin/events/new)
+
+You can configure the duration of the drop and the number of poap issued
+It creates as many link as needed to distribute the POAP or you can also whitlist ethereum addresses.
+
+The request is reviewed by the POAP team within 24 hours, more details on their doc [here](https://poap.zendesk.com/hc/en-us/articles/9702718846989)
+
+Pros
+- more recognised
+- Integrated in many applications and wallets
+
+Cons
+- Get the event accepted is not always straightforward ?
+
+Minted as non-fungible tokens on the blockchain under the ERC-721 standard.
+
+## [Sismo](sismo.io)
+[factory to create POAP / ZK Badge](https://factory.sismo.io/create-badge)
+
+Sismo is an attestation protocol
+Allows to reveal data from web2 or web3 a badges
+It looks similar to passport
+
+>Sismo allows users to aggregate their identities by importing owned accounts into the [Sismo Vault](/sismo-docs/what-is-sismo/sismo-vault)
+
+>Badges are non-transferable tokens (SBTs) that represent attestations issued by the Sismo protocol.
+
+It could be use to automatically allow a github contributor to mint a badge.
+
+>By clicking an integrated Prove with Sismo button, users can bring their reputation to applications in a frictionless and privacy-preserving manner. In this regard, Prove with Sismo can become the new standard for accessing applications on web3.
+
+- approved or not under 48h
+- Regular data about the badge Name descr, svg..
+- Easy to use interface
+
+## [Mint Kudos](https://mintkudos.xyz/?redirect=/create)
+Example of Kudos use cases in the [doc](https://docs.mintkudos.xyz/use-cases/kudos-use-cases)
+
+Mint kudos allows to mint kudos on behalf of a community.
+There is a form to fill to be able to mint NTT.
+
+Soul Bound tokens are free to mint (paid by mintkudos) are simple to create (as long as you ahve image title and descriptions) they can either be directly send with a discord bot or shared and mint from a link or sent out directly to a list of addresses.
+
+Positive
+- free to mint
+- polygon network
+- easy to create when your are admin of a community
+- Possible to test on Mumbai testnet first
+- Token are non transferrable
+- May be able to bridge to other chains in the future
+-  integrated in other web3 app ed mazury.xyz, opensea, rarible
+
+My takes 
+- looks appropriate for rewarding large contributions and spare out Hackathon attendance and prize winner tokens
+
