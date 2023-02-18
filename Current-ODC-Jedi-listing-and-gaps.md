@@ -7,7 +7,7 @@
 | Epowell101       |       X               |    X              |      X
 | SpaceT           |       X               | need email        |      X
 | Stefi_says       |       X               | need email        |      X
-| Zer8             |       X               | need email        |   - need email or Github ID
+| Zer8             |       X               | need email        |      X
 | Baoki            |       X               |    X              |      X
 
 Github X = "owner" - many ODC members may also be added as "member"
