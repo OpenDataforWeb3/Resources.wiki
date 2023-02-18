@@ -1,7 +1,7 @@
 
 | Individuals:          | Discord:       |    Calendar:       |      Github:       |        
 |--------------|----------------|--------------------|----------------|
-| Gray -           |       X               | need email        |      X
+| Gray -           |       X               |    X              |      X
 | PouPou -         |       X               |    X              |      X
 | Sarob -          |       X               |    X              |      X
 | Epowell101       |       X               |    X              |      X
