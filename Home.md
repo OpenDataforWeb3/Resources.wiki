@@ -53,11 +53,12 @@ The [ODC Website](https://opendatacommunity.org/) is in process and we'd love yo
 ## Other Links
 
 - WHY the ODC? Check out our [PRIMER](https://www.loom.com/share/bd5a722fdd91444b81e525f650f2e857) video by EPowell
+- February 2023 presentation & other presentations available [HERE](https://docs.google.com/presentation/d/1Ic4p9o2pLHETjBv1N9v4wkLTYToZxh-GP6Bo8ICtkko/edit?usp=sharing)
 - Our [Gnosis Safe Wallet](https://app.safe.global/eth:0xA2b40C0db9d1FADffaA122DdbFE1bb0Ee4fB1EAC/home)
 - [Launch Announcement of the ODC, Nov 2022](https://gov.gitcoin.co/t/gitcoin-starts-and-supports-the-opendata-community/11886)
 - [Gitcoin FDD Github](https://github.com/Fraud-Detection-and-Defense) including useful Lego docs with more to come
 
- ## Some Infrastructure mussings from our community 
+ ## Some Infrastructure musings from our community 
   - [DAO Governance Solutions](DAO-Governance-Solutions.md)
   - [Researching web3 alternatives to YouTube](https://github.com/OpenDataforWeb3/Landscape/wiki/Researching-web3-alternatives-to-YouTube/_edit)
   - [Badging solutions](https://github.com/OpenDataforWeb3/Landscape/wiki/Badging-Solutions)
