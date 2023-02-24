@@ -17,8 +17,9 @@
 * Founding Sponsors help to provide oversight and guidance to the ODC
 * Web3 stakeholders interested in protecting web3 from Sybil attacks and data centralization please get in touch
 
-## the Landscape 
-- [The Landscape](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/landscape.md), one of our first projects is to create a living Landscape of decentralized solutions for use by web3 data analysts and developers. [Primo Data](https://primodata.org/) is another great resource
+## The Landscape 
+- [The Landscape](https://opendatacommunity.org/docs/landscape/), one of our first projects is to create a living Landscape of decentralized solutions for use by web3 data analysts and developers. 
+- [Primo Data](https://primodata.org/) is another great resource
 
 ## Community Meetings
 We have several meetings throughout the week in our [ODC DISCORD](https://discord.gg/havA38Xa7q)
@@ -28,12 +29,7 @@ Subscribe to the Events Calendar by adding [this URL](https://calendar.google.co
 
 [ODC Discord](https://discord.gg/havA38Xa7q) & [Twitter Account](https://twitter.com/OpenDataforWeb3)
 
-## Contribute to the ODC
-We want to build the Open Data Community with YOU!
-- Check out our [How to Contribute](https://github.com/OpenDataforWeb3/Landscape/blob/main/CONTRIBUTING.md) document to get started. If you have any questions, ask us in the discord
-- We have several Working Groups to help advance the mission of the ODC. [FIND OUT MORE HERE](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/Get-Involved.md) 
-
-The [ODC Website](https://opendatacommunity.org/) is in process and we'd love your help!
+## [Contribute to the ODC](https://github.com/OpenDataforWeb3/Resources#active-projects)
 
 ## [Find our latest information in the ODC Blog](https://opendatacommunity.org/blog/)
 
