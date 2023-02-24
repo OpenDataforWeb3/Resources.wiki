@@ -24,12 +24,6 @@
 We have several meetings throughout the week in our [ODC DISCORD](https://discord.gg/havA38Xa7q)
 - You can find our meetings and events schedule [here in our Calendar](https://calendar.google.com/calendar/u/0/embed?src=698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932@group.calendar.google.com&ctz=America/Los_Angeles)
 
-**TLDR:**
-  - General meet every Tuesday 6:30am PT, 
-  - Engineering meet every Thursday 7am PT
-  - Publishing meet every Friday 7am PT
-  - Twitter spaces - usually Thursday am at 7:00am PT with interesting projects and other OpenData subjects
-
 Subscribe to the Events Calendar by adding [this URL](https://calendar.google.com/calendar/ical/698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932%40group.calendar.google.com/public/basic.ics) to gcal. Instructions can be [found here](https://support.google.com/calendar/answer/37100?hl=en&co=GENIE.Platform%3DDesktop&oco=1).
 
 [ODC Discord](https://discord.gg/havA38Xa7q) & [Twitter Account](https://twitter.com/OpenDataforWeb3)
