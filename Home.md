@@ -41,7 +41,7 @@ We want to build the Open Data Community with YOU!
 
 The [ODC Website](https://opendatacommunity.org/) is in process and we'd love your help!
 
-## Find our latest information in the ODC Blog]((https://opendatacommunity.org/blog/)
+## [Find our latest information in the ODC Blog](https://opendatacommunity.org/blog/)
 
 ## Other Links
 
