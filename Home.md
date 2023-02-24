@@ -12,11 +12,6 @@
 
 - Our **FIRST HACKATHON** was in October 2022. [Check out the submissions here](https://docs.google.com/spreadsheets/d/1J9KFdMi04T5FP5s7u_PoU_n_iAvtZVRGJxB_DJxaJRc/edit#gid=0)
 
-## Sandbox and an Operating Stack
-> As of February 2023, our immediate priorities include: 
-* Productizing or standardizing our support for Sandbox projects 
-* Building a shared and open example decentralized data stack for analysis
-
 ## Founding Partners and Sponsors
 * Gitcoin via the FDD has seeded and helped to found the OpenData Community
 * Founding Sponsors help to provide oversight and guidance to the ODC
@@ -46,9 +41,7 @@ We want to build the Open Data Community with YOU!
 
 The [ODC Website](https://opendatacommunity.org/) is in process and we'd love your help!
 
-## ODC Blog
-- [DATA Builder Hackathon](https://opendatacommunity.org/blog/data-builder-hackathon/)
-- [OpenData Community Hackathon: Partners host educational Twitter Spaces](https://opendatacommunity.org/blog/opendata-community-hackathon-partners-host-educational-twitter-spaces/)
+## Find our latest information in the ODC Blog]((https://opendatacommunity.org/blog/)
 
 ## Other Links
 
