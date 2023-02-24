@@ -12,11 +12,6 @@
 
 - Our **FIRST HACKATHON** was in October 2022. [Check out the submissions here](https://docs.google.com/spreadsheets/d/1J9KFdMi04T5FP5s7u_PoU_n_iAvtZVRGJxB_DJxaJRc/edit#gid=0)
 
-## Founding Partners and Sponsors
-* Gitcoin via the FDD has seeded and helped to found the OpenData Community
-* Founding Sponsors help to provide oversight and guidance to the ODC
-* Web3 stakeholders interested in protecting web3 from Sybil attacks and data centralization please get in touch
-
 ## The Landscape 
 - [The Landscape](https://opendatacommunity.org/docs/landscape/), one of our first projects is to create a living Landscape of decentralized solutions for use by web3 data analysts and developers. 
 - [Primo Data](https://primodata.org/) is another great resource
@@ -27,7 +22,7 @@ We have several meetings throughout the week in our [ODC DISCORD](https://discor
 
 Subscribe to the Events Calendar by adding [this URL](https://calendar.google.com/calendar/ical/698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932%40group.calendar.google.com/public/basic.ics) to gcal. Instructions can be [found here](https://support.google.com/calendar/answer/37100?hl=en&co=GENIE.Platform%3DDesktop&oco=1).
 
-[ODC Discord](https://discord.gg/havA38Xa7q) & [Twitter Account](https://twitter.com/OpenDataforWeb3)
+## Communication through [ODC Discord](https://discord.gg/havA38Xa7q) & [Twitter Account](https://twitter.com/OpenDataforWeb3)
 
 ## [Contribute to the ODC](https://github.com/OpenDataforWeb3/Resources#active-projects)
 
