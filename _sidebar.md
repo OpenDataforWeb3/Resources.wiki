@@ -1,5 +1,6 @@
 - [home](https://github.com/OpenDataforWeb3/Landscape/wiki/)
 
+- [24 Feb 2023 sandbox meeting](https://github.com/OpenDataforWeb3/Resources/wiki/24-Feb-2023-Sandbox-meeting)
 - [21 Feb 2023 Sandbox meeting](https://github.com/OpenDataforWeb3/Resources/wiki/21-February-2023-agenda-and-notes)
 - [17 Feb 2023 Sandbox meeting](https://github.com/OpenDataforWeb3/Resources/wiki/1st-workgroup-meeting---17st-Feb)
 - Feb 14 meeting: [agenda and notes](https://github.com/OpenDataforWeb3/Resources/wiki/14-February-2023-agenda)
