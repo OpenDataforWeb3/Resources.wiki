@@ -1,0 +1,28 @@
+## General weekly meetings 
+- [21 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/21-February-2023-agenda-and-notes)
+- [14 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/14-February-2023-agenda)
+- [10 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/Judging-the-Hackathon---Discussion-Notes-and-Next-Steps---10-Feb-2023)
+- [7 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/7-February-2023)
+- [24 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/24-January-2023-meeting)
+- [16 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/meeting-16-Jan-2023)
+- [10 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/meeting-10-Jan-2023)
+- [03 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/Agenda-for-January-3rd,-2023:-here-comes-the-hackathon!)
+- [27 Dec 2022](https://github.com/OpenDataforWeb3/Resources/wiki/Agenda-for-December-27th:)
+- [20 Dec 2022](https://github.com/OpenDataforWeb3/Resources/wiki/Agenda-for-Meeting:--20-December-2022)
+- [13 Dec 2022](https://github.com/OpenDataforWeb3/Landscape/wiki/Agenda-for-Meeting:--13-December-2022)
+- [06 Dec 2022](https://github.com/OpenDataforWeb3/Landscape/wiki/Agenda-for-weekly-discussion:--12-06-2022---updated-with-notes)
+- [29 Nov 2022](https://github.com/OpenDataforWeb3/Landscape/wiki/Agenda-for-weekly-discussion:--11-29-2022)
+
+## Website/Engineering meetings 
+- [1 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/1-Mar-2023-Engineering-Meeting)
+- [19 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/19jan-engineering-meeting)
+
+## Biz Dev/Outreach/Comms meetings 
+- [20 Jan 2023 - Publishing](https://github.com/OpenDataforWeb3/Resources/wiki/publishing-meeting-20jan2023)
+- [13 Jan 2023 - Publishing](https://github.com/OpenDataforWeb3/Resources/wiki/13jan2022-website-publishing-meeting)
+
+## Sandbox meetings
+- [24 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/24-Feb-2023-Sandbox-meeting)
+- [17 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/1st-workgroup-meeting---17st-Feb)
+
+
