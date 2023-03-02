@@ -18,6 +18,7 @@
 - [19 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/19jan-engineering-meeting)
 
 ## Biz Dev/Outreach/Comms meetings 
+- [2 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/2-Mar-2023)
 - [20 Jan 2023 - Publishing](https://github.com/OpenDataforWeb3/Resources/wiki/publishing-meeting-20jan2023)
 - [13 Jan 2023 - Publishing](https://github.com/OpenDataforWeb3/Resources/wiki/13jan2022-website-publishing-meeting)
 
