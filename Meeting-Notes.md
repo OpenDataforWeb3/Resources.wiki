@@ -1,4 +1,5 @@
 ## General weekly meetings 
+- [7 March 2023](https://github.com/OpenDataforWeb3/Resources/wiki/7-March-2023-meeting-agenda)
 - [21 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/21-February-2023-agenda-and-notes)
 - [14 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/14-February-2023-agenda)
 - [10 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/Judging-the-Hackathon---Discussion-Notes-and-Next-Steps---10-Feb-2023)
