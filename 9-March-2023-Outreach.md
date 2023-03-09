@@ -53,3 +53,16 @@ Awesome way to recognise the good work of community members. Evan is currently w
 ### Cadence
 
 - Evan to ping ODC Jedi for details to be included in update tweet. This will likely happen Wednesday from now on.
+
+### Additional ideas
+
+@owanikin
+Can we also extend this "discovery bounty" to other sponsors as well, trueblocks etc.. Perhaps the idea is to help participants engange with the sponsors' tech during the hackathon
+
+@ZER8
+Some ideas around founding sponsors:
+
+-gamify the process, maybe a smol bounty to be allocated via QF and shared amongst the people that reach out and start a conversation that leads to smth(just 4 fun)
+-create outreach pitch for possible sponsors, a step-by-step process would allow more people to get involved
+-then maybe Shawn and Evan can follow up afterwards (or someone else)
+
