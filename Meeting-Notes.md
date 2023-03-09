@@ -1,9 +1,9 @@
 ## General weekly meetings 
-- [7 March 2023](https://github.com/OpenDataforWeb3/Resources/wiki/7-March-2023-meeting-agenda)
+- [07 March 2023](https://github.com/OpenDataforWeb3/Resources/wiki/7-March-2023-meeting-agenda)
 - [21 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/21-February-2023-agenda-and-notes)
 - [14 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/14-February-2023-agenda)
 - [10 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/Judging-the-Hackathon---Discussion-Notes-and-Next-Steps---10-Feb-2023)
-- [7 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/7-February-2023)
+- [07 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/7-February-2023)
 - [24 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/24-January-2023-meeting)
 - [16 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/meeting-16-Jan-2023)
 - [10 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/meeting-10-Jan-2023)
@@ -19,15 +19,15 @@
 - [01 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/1-Mar-2023-Engineering-Meeting)
 - [19 Jan 2023](https://github.com/OpenDataforWeb3/Resources/wiki/19jan-engineering-meeting)
 
-## Biz Dev/Outreach/Comms meetings 
-- [2 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/2-Mar-2023)
+## Biz Dev/Outreach meetings 
+- [09 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/9-March-2023-Outreach)
+- [02 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/2-Mar-2023)
 - [20 Jan 2023 - Publishing](https://github.com/OpenDataforWeb3/Resources/wiki/publishing-meeting-20jan2023)
 - [13 Jan 2023 - Publishing](https://github.com/OpenDataforWeb3/Resources/wiki/13jan2022-website-publishing-meeting)
 
 ## Sandbox meetings
-- [3 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/3rd-March-2023---Sandbox-Meeting)
+- [03 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/3rd-March-2023---Sandbox-Meeting)
 - [24 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/24-Feb-2023-Sandbox-meeting)
 - [17 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/1st-workgroup-meeting---17st-Feb)
 
-## Outreach meetings
-- 
+
