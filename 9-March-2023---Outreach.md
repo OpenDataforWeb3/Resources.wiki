@@ -1,5 +1,4 @@
-Update:
-
+Update & action items:
 - Founding sponsors
    - Gitcoin, Ocean, POKT, many others
    - Tracking mechanism
