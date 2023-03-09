@@ -29,4 +29,5 @@
 - [24 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/24-Feb-2023-Sandbox-meeting)
 - [17 Feb 2023](https://github.com/OpenDataforWeb3/Resources/wiki/1st-workgroup-meeting---17st-Feb)
 
-
+## Outreach meetings
+- 
