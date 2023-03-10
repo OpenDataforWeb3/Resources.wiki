@@ -36,3 +36,8 @@ Notes:
 - Team previously focused on the participants ability to collaborate and can we combine some of them
 - Some thoughts on the sandbox instructions and which types of projects to encourage
     - **action: Create an issue on this**
+- Current thinking of end April for hackathon, as gitcoin grants round ends
+- **Action: publish hackathon date as 4th week April**
+- **action: outreach: We should apply for gitcoin, Ava grants rounds**
+- **Sean: will pick up working with omni’s OSS project and collaborate with someone on the hackathon to sandbox instructions**
+- **action: Kevin has a small development team, might help us build a lego registry if we make seem like a project to collaborate on.**
