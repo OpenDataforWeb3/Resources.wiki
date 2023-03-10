@@ -30,7 +30,8 @@ Notes:
     - Reusing poupou's hackathon work
     - ava has 500 participants so filtering is critical
 - **Action: Omni asked: Do we have a lego registry? **
-- Can we help Allo work stream within gitcoin ?
+- **action: pick up Omni's OSS project as sandbox project?**
+- Can we help Allo work stream within gitcoin?
 - categories: Can we pick a national champion?
 - Team previously focused on the participants ability to collaborate and can we combine some of them
 - Some thoughts on the sandbox instructions and which types of projects to encourage
