@@ -3,6 +3,9 @@ Agenda:
    - x point system to become candidates for Regen Ranger & for ODC Jedi
    - followed by votes
    - annual terms / calendar years?
+- Gitcoin update
+   - 13 5 5 -> 6 month goals for Gitcoin
+   - What could this mean to our community?  How can we help?
 - Founding of a professional services organization
    - aligned with but not part of ODC
    - seeking fellow founders
@@ -11,6 +14,7 @@ Agenda:
        - crystalize positioning & vision / mission / beachhead (scope of focus) & simple 36 month plan
        - % to overhead vs. billable rates of team members; fixed priced engagements? ; cash vs. token compensation
 - Review Issues
+   - [https://github.com/orgs/OpenDataforWeb3/projects/1/views/11](https://github.com/orgs/OpenDataforWeb3/projects/1/views/11)
 - Update from each workgroup
     - Sandbox
     - Engineering
