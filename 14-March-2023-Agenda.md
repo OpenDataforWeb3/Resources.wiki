@@ -6,6 +6,8 @@ Agenda:
 - Gitcoin update
    - 13 5 5 -> 6 month goals for Gitcoin
    - What could this mean to our community?  How can we help?
+   - April 25th - May 9th for the next rounds
+        1. ZK Tech  2. OSS  3. Eth Infra  4. Community & Education  5. Climate
 - Founding of a professional services organization
    - aligned with but not part of ODC - also aligned with PGF from Gitcoin (they can program manage rounds)
    - seeking fellow founders
