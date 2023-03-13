@@ -17,3 +17,4 @@ Agenda:
     - Outreach
     - Website
 - other
+   - ODC Shoutouts
