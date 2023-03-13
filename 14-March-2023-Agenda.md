@@ -16,6 +16,8 @@ Agenda:
     - Passport has good early results, but we did see a significant portion of known sybils able to earn a sufficient score (~77% passing where passport was attempted)
     - Way forward: increased attention to grantee trust scores and the application process
    - Also emphasis on having an inhouse infrastructure for data
+   - Potential GCPs
+      - Open Data Community - $100k - 250k depending on other founding members 
 
 - Founding of a professional services organization
    - aligned with but not part of ODC - also aligned with PGF from Gitcoin (they can program manage rounds)
