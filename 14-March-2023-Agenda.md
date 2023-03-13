@@ -7,7 +7,7 @@ Agenda:
    - 13 5 5 -> 6 month goals for Gitcoin
    - What could this mean to our community?  How can we help?
 - Founding of a professional services organization
-   - aligned with but not part of ODC
+   - aligned with but not part of ODC - also aligned with PGF from Gitcoin (they can program manage rounds)
    - seeking fellow founders
    - expectations for founding team:  X hours (minutes) a week; ownership of activities; successful execution
    - priorities can include:
