@@ -1,0 +1,18 @@
+Agenda:
+- Governance: people pipeline debrief 
+   - x point system to become candidates for Regen Ranger & for ODC Jedi
+   - followed by votes
+   - annual terms / calendar years?
+- Founding of a professional services organization
+   - aligned with but not part of ODC
+   - seeking fellow founders
+   - expectations for founding team:  X hours (minutes) a week; ownership of activities; successful execution
+   - priorities can include:
+       - crystalize positioning & vision / mission / beachhead (scope of focus) & simple 36 month plan
+       - % to overhead vs. billable rates of team members; fixed priced engagements? ; cash vs. token compensation
+- Review Issues
+- Update from each workgroup
+    - Engineering
+    - Outreach
+    - Website
+- other
