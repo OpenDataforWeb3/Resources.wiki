@@ -12,6 +12,7 @@ Agenda:
        - % to overhead vs. billable rates of team members; fixed priced engagements? ; cash vs. token compensation
 - Review Issues
 - Update from each workgroup
+    - Sandbox
     - Engineering
     - Outreach
     - Website
