@@ -17,6 +17,7 @@ How can we decentralize the above and outreach more broadly?
    - scheduling a meeting w/ a ODC supporter like a hackathon sponsor
    - confirmed participation in anything by a supporter
    - submitted a proposal
+- epowell - set up gmail for those that want it @opendatacommunity.org -> EP currently paying personally for it $14 / month, may expense in future
 
 Weekly update:
 - should we also have a Forum post - start to update the Discourse?
