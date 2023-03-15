@@ -6,3 +6,4 @@ Attendees: zen, spacet, poupou, hebbs, gray, baoki, sarob
 - Zen points out the operations of minting SBT should be permanent. General discussion about how the the SBT would be used in elections and proposals. 
 - Sean will be working on pokt, trublocks training. Zen is interested as well. 
 - Working on GCP credits for building out relay nodes for the hackathon and CICD pipeline for long term
+   - epowell comment (didn't attend) -> chatting w/ Google again later today pacific time; Akash & Filecoin *may* be interested as well
