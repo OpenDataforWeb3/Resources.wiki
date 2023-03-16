@@ -2,10 +2,12 @@ Draft Agenda:
 
 Status of outreach:
 - Twitter space schedule
-  - plus promotion
+  - plus promotion 
 - Founding Partners
 - Hackathon sponsors
 the above updated here:  activities updated in the CRM:  [ODC CRM spreadsheets](https://docs.google.com/spreadsheets/d/1zjPi_ysnaHMVSr5gp6yOQ9maYyTXUXjS7KqviD9o4Hk/edit#gid=697017607)
+
+Regen Rangers - web site and so on
 
 - Speaking & attending conferences - WHO WANTS TO DO THIS
 [Events List](https://docs.google.com/spreadsheets/d/1KtyFTb_W282bQ1xoVA5rlTwTDz3QfhswWIVpXhpbQIc/edit#gid=696686482)
@@ -22,3 +24,4 @@ How can we decentralize the above and outreach more broadly?
 Weekly update:
 - should we also have a Forum post - start to update the Discourse?
 - will do weekly tweet stream this weekend - draft:
+[Tweet Stream](https://docs.google.com/document/d/1FOMzaHRPs2Xyb2VTiFKH5i9TrIM672hbDjXdG0MPq68/edit)
