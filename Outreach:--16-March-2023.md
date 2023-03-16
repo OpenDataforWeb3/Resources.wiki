@@ -7,7 +7,7 @@ Status of outreach:
 - Hackathon sponsors
 the above updated here:  activities updated in the CRM:  [ODC CRM spreadsheets](https://docs.google.com/spreadsheets/d/1zjPi_ysnaHMVSr5gp6yOQ9maYyTXUXjS7KqviD9o4Hk/edit#gid=697017607)
 
-Regen Rangers - web site and so on
+Regen Rangers - [Progress on Bounty](https://github.com/franfran20/regen_rangers_bounty)
 
 - Speaking & attending conferences - WHO WANTS TO DO THIS
 [Events List](https://docs.google.com/spreadsheets/d/1KtyFTb_W282bQ1xoVA5rlTwTDz3QfhswWIVpXhpbQIc/edit#gid=696686482)
