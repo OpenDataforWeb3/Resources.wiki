@@ -3,6 +3,9 @@ Overview:
 Please boost the Twitter spaces & attend
 - Wednesday and Thursday
 
+[Wednesday - Gitcoin Passport!](https://twitter.com/OpenDataforWeb3/status/1636472848490594309?s=20)
+[Thursday - Ceramic CTO!](https://twitter.com/OpenDataforWeb3/status/1637606172705566720?s=20)
+
 Some discussions w/ Protocol Labs & Google / BlockchainETL / Baselayer
 - we can talk offline
 
