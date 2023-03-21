@@ -22,7 +22,7 @@ We have several meetings throughout the week in our [ODC DISCORD](https://discor
 You can see agendas and notes from these [discussions here](https://github.com/OpenDataforWeb3/Resources/wiki/Meeting-Notes)
 
 You can also subscribe to our meetings and events schedule [here in our Calendar](https://calendar.google.com/calendar/u/0/embed?src=698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932@group.calendar.google.com&ctz=America/Los_Angeles)
-- Find notes to previous meetings [here](https://github.com/OpenDataforWeb3/Resources/wiki/Meeting-Notes)
+- Find notes and agenda from previous meetings [here](https://github.com/OpenDataforWeb3/Resources/wiki/Meeting-Notes)
 
 Subscribe to the Events Calendar by adding [this URL](https://calendar.google.com/calendar/ical/698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932%40group.calendar.google.com/public/basic.ics) to gcal. Instructions can be [found here](https://support.google.com/calendar/answer/37100?hl=en&co=GENIE.Platform%3DDesktop&oco=1).
 
