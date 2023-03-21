@@ -18,7 +18,7 @@
 
 ## Community Meetings
 We have several meetings throughout the week in our [ODC DISCORD](https://discord.gg/havA38Xa7q)
-You can see agendas and notes from these discussions here 
+You can see agendas and notes from these [discussions here](https://github.com/OpenDataforWeb3/Resources/wiki/Meeting-Notes)
 You can also subscribe to our meetings and events schedule [here in our Calendar](https://calendar.google.com/calendar/u/0/embed?src=698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932@group.calendar.google.com&ctz=America/Los_Angeles)
 - Find notes to previous meetings [here](https://github.com/OpenDataforWeb3/Resources/wiki/Meeting-Notes)
 
