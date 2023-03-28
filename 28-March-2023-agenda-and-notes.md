@@ -35,3 +35,33 @@ Status:
     - do hands on work with Sandbox projects & with data node as they progress
     - other - wdyt?
 
+
+Notes:
+
+Competition vs. cooperation w Gitcoin
+
+Main difference:
+- we focus on supporting Legos
+- Gitcoin process & workflow focuses on the primary process
+
+Use of Redash
+Stakeholders could also be other round owners - in both cases
+Plugability of pipelines might be a crucial piece of what we are doing
+Is it as simple as Gitcoin = UX designers & persona focused folks
+
+OpenData Community - data science & which Legos would be useful
+Are they building in open source?
+Our update: (paraphrasing @stefi_says )
+- makes some validations -
+   - the first few Legos?
+   - web site, twitter, and Github
+   - does this overlap with Gitcoin? 
+
+Additional background from @stefi_says 
+- working w/ @Gray @ZER8🧠 @baoki | Gitcoin FDD & ODC 
+- need help to:  use Java & dashboard update
+- repository issues live
+Let me know if I can help fund an issue - or others
+
+Did Kikura agree to let us use its hackathon contribution? I still don't see any license file in its github
+
