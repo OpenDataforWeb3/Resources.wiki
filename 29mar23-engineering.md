@@ -1,0 +1,6 @@
+- configuration of an erigon ethereum node on Akash https://github.com/OpenDataforWeb3/Resources/issues/149
+- configuration of an erigon - trueblocks node
+- configuration of an POKT node
+- Gitcoin stack collaboration with trueblocks
+- use of containers and K3
+- getting access to the gitcoin passport index
