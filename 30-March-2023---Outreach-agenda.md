@@ -11,6 +11,9 @@ Thursday and Friday
 - get the hackathon landing page on Buildbox
 - get draft tight for initial review
 
+- PouPou feedback from Paris
+- Steffi speaking at EthSamba!!
+
 Opportunities and ideas:
 - Offer to perform meta governance supporting OpenData across many communities (from a supporter at POKT)
     - maybe we could ask to have resources delegated to us as well which in some cases via staking could generate return
