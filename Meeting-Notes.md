@@ -1,4 +1,5 @@
 ## General weekly meetings 
+- [28 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/28-March-2023-agenda-and-notes)
 - [21 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/21-March-2023-agenda---welcoming-DisruptionJoe)
 - [14 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/14-March-2023-Agenda)
 - [07 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/7-March-2023-meeting-agenda)
