@@ -16,6 +16,7 @@ Opportunities and ideas:
     - maybe we could ask to have resources delegated to us as well which in some cases via staking could generate return
 - Create an OpenData chain consisting of many nodes running archive & TrueBlocks & perhaps Ceramic and other (being discussed within Gitcoin)
     - where the high-value performers in the chain initially are simply rewarded through for example Hypercerts & retroactive funding 
+    - [https://hypercerts.org/docs/](https://hypercerts.org/docs/)
 
 - Supporting professional services
     - seems likely we will see some succeeding - we should be able to benefit from them
