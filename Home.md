@@ -1,14 +1,11 @@
 # Welcome to the ODC Wiki
 
 ## Hackathons
-> Our **SECOND HACKATHON** Databuilders, ENDED January 31st, 2023. Check out the [hackathon HERE](https://gitcoin.co/hackathon/DataBuilders/)
 
-- Here are some of the criteria being used by judges in reviewing submissions:
-  - [Hackathon Judging Example Criteria & Checklists](https://github.com/OpenDataforWeb3/Resources/wiki/Hackathon-Judging-Criteria-and-Tools)
-- [Data Builder hackathon notes and tips](https://github.com/OpenDataforWeb3/Resources/wiki/Data-Builder-Hackathon-Notes-and-Tips)
-- [Helpful FAQ's for the Hackathon](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/faq.md)
-- [Data Dictionary for the Hackathon](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/data-dictionary.md)
-- [Glossary of Terms](https://github.com/OpenDataforWeb3/Resources/blob/main/docs/glossary.md)
+> We have an archive for our hackathons here:
+[https://github.com/OpenDataforWeb3/hackathon](https://github.com/OpenDataforWeb3/hackathon)
+
+> Our **SECOND HACKATHON** Databuilders, ENDED January 31st, 2023. Check out the [hackathon HERE](https://github.com/OpenDataforWeb3/hackathon/blob/main/January%202023%20-%20DataBuilders%20Hackathon.md)
 
 - Our **FIRST HACKATHON** was in October 2022. [Check out the submissions here](https://docs.google.com/spreadsheets/d/1J9KFdMi04T5FP5s7u_PoU_n_iAvtZVRGJxB_DJxaJRc/edit#gid=0)
 
