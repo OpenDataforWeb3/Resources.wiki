@@ -7,7 +7,7 @@
 
 > Our **SECOND HACKATHON** Databuilders, ENDED January 31st, 2023. Check out the [hackathon HERE](https://github.com/OpenDataforWeb3/hackathon/blob/main/January%202023%20-%20DataBuilders%20Hackathon.md)
 
-- Our **FIRST HACKATHON** was in October 2022. [Check out the submissions here](https://docs.google.com/spreadsheets/d/1J9KFdMi04T5FP5s7u_PoU_n_iAvtZVRGJxB_DJxaJRc/edit#gid=0)
+> Our **FIRST HACKATHON** was in October 2022. [Check out the submissions here](https://docs.google.com/spreadsheets/d/1J9KFdMi04T5FP5s7u_PoU_n_iAvtZVRGJxB_DJxaJRc/edit#gid=0)
 
 ## The Landscape 
 - [The Landscape](https://opendatacommunity.org/docs/landscape/), one of our first projects is to create a living Landscape of decentralized solutions for use by web3 data analysts and developers. 
