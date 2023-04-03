@@ -2,6 +2,9 @@
 
 ## Hackathons
 
+We have quarterly Hackathons - if you might be interested in collaborating on a hackathon, please get in touch.  
+Our next Hackathon is in late April of 2023, corresponding with the Gitcoin Beta Public Goods funding round.  
+
 > We have an archive for our hackathons here:
 [https://github.com/OpenDataforWeb3/hackathon](https://github.com/OpenDataforWeb3/hackathon)
 
