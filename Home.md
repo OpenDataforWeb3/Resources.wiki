@@ -14,7 +14,7 @@ Our next Hackathon is in late April of 2023, corresponding with the Gitcoin Beta
 
 ## Legos
 
-> We are well known for the use of Legos - packaged and containerized algorithms.  By building and sharing Legos we believe we can help to make web3 data analysis more transparent and modular.  More information about these Legos can be found:
+We are well known for the use of Legos - packaged and containerized algorithms.  By building and sharing Legos we believe we can help to make web3 data analysis more transparent and modular.  More information about these Legos can be found:
 * Our Docs:  [ODC Lego Docs - short](https://github.com/OpenDataforWeb3/Resources/blob/9209548a1285fc5cb5ba224ec46a7fa9e01c8a95/docs/Legos.md)
 * Original Gitcoin Docs:  [More explanation - FDD Docs](https://github.com/Fraud-Detection-and-Defense/lego-docs)
 
