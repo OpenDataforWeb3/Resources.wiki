@@ -9,6 +9,12 @@
 
 > Our **FIRST HACKATHON** was in October 2022. [Check out the submissions here](https://docs.google.com/spreadsheets/d/1J9KFdMi04T5FP5s7u_PoU_n_iAvtZVRGJxB_DJxaJRc/edit#gid=0)
 
+## Legos
+
+> We are well known for the use of Legos - packaged and containerized algorithms.  By building and sharing Legos we believe we can help to make web3 data analysis more transparent and modular.  More information about these Legos can be found:
+* Our Docs:  [ODC Lego Docs - short](https://github.com/OpenDataforWeb3/Resources/blob/9209548a1285fc5cb5ba224ec46a7fa9e01c8a95/docs/Legos.md)
+* Original Gitcoin Docs:  [More explanation - FDD Docs](https://github.com/Fraud-Detection-and-Defense/lego-docs)
+
 ## The Landscape 
 - [The Landscape](https://opendatacommunity.org/docs/landscape/), one of our first projects is to create a living Landscape of decentralized solutions for use by web3 data analysts and developers. 
 - [Primo Data](https://primodata.org/) is another great resource
