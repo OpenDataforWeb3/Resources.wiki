@@ -25,5 +25,5 @@ notes:
   * both datasets could be used for the hackathon
   * **ODC engineering issue techniques used to identify sybils and create Loki, not well understand and could be reverse engineered**
 * **ODC issue Zen FDDhub tool to access the graph IO data. needs credits. engineering every couple days dump to ocean.** 
-* **ODC issue API doesn't have time stamps and rate limited. engineering needs to pull and normalized. **
+* **ODC issue API doesn't have time stamps and rate limited. engineering needs to pull and normalized.**
 * **ODC issue engineering supports gathering data from various sources and normalizes it into data sets that the ODC community and hackathons can use for analysis**
