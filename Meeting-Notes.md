@@ -35,6 +35,7 @@
 - [13 Jan 2023 - Publishing](https://github.com/OpenDataforWeb3/Resources/wiki/13jan2022-website-publishing-meeting)
 
 ## Sandbox meetings
+- [07 Apr 2023](https://github.com/OpenDataforWeb3/Resources/wiki/07-apr-23-sandbox-meeting)
 - [17 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/17th-March---Sandbox-meeting)
 - [13 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/13mar2023-discuss-people-project-pipelines)
 - [10 Mar 2023](https://github.com/OpenDataforWeb3/Resources/wiki/10-March-Sandbox-weekly-meeting)
