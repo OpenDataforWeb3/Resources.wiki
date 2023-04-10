@@ -16,3 +16,10 @@ Agenda:
 - 15 minutes on the grant review process:  likely welcoming 2 leaders from grant operations at Gitcoin, Ben & Jon
      - how can we learn more
      - demo of dashboards
+
+- other:  governance Hats POC
+     - extremely available to help implement  [POC](https://app.hatsprotocol.xyz/trees/5/9/9)
+     - need to document it and try it IMO - can start minting roles now
+     - will need modules to take over for people (aka social ware)
+           - integrations can include:  automatic addition to multisig for voting - will implement asap
+                     - also can include:  some method of querying for points - in accordance with our algorithms
