@@ -1,0 +1,18 @@
+Agenda:
+- blockers & updates:
+   - Hackathon:
+       - outreach - new judges & sponsors!
+          - getting specific on bounties such as:
+             - Passport tuning - by the way broader personas than Allo grant ops
+             - Sybil Loki & Thor updates & care and feeding:  https://github.com/OpenDataforWeb3/Resources/issues/160
+          - Twitter spaces:
+             - definitely recommend understanding Bacalhau - (see below)
+             - DisruptionJoe on Thursday
+       - Sandbox project(s)
+           - Grant Review, Sybil Review, Lego reviews
+       - Data sources & related compute
+           - have we specified the path for a hackathon participant for the 2x2x2 discussed last week?
+           - i.e. Sybil & Grants, on chain and off chain, during and after the round?
+- 15 minutes on the grant review process:  likely welcoming 2 leaders from grant operations at Gitcoin, Ben & Jon
+     - how can we learn more
+     - demo of dashboards
