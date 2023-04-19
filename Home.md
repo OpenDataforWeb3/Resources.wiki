@@ -5,6 +5,9 @@
 We have quarterly Hackathons - if you might be interested in collaborating on a hackathon, please get in touch.  
 Our next Hackathon is in late April of 2023, corresponding with the Gitcoin Beta Public Goods funding round.  
 
+You can join the Regen Rangers Hackathon NOW - it kicks off April 25th and ends May 15th.
+Please visit our the hackathon site here:  [Regen Rangers Hackathon](https://app.buidlbox.io/opendata/regen-rangers-hack)
+
 > We have an archive for our hackathons here:
 [https://github.com/OpenDataforWeb3/hackathon](https://github.com/OpenDataforWeb3/hackathon)
 
