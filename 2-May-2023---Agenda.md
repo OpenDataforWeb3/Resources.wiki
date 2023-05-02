@@ -7,6 +7,7 @@ We are in the midst of the hackathon.
    - thank you PouPou for the really inspirational Friday "workshop"
        - other ideas?
    - improvements on website!
+   - take off in Twitter followers
    - delayed the check-in milestone because data concerns
 - data:
    - how are we doing?
@@ -15,5 +16,9 @@ We are in the midst of the hackathon.
    - significant questions?  
 - Sandbox projects
    - how are they doing?
+- Hats protocol
+   - live shortly 
+
+
 
 
