@@ -4,6 +4,7 @@ We are in the midst of the hackathon.
    - 51 active projects per:  https://app.buidlbox.io/opendata/regen-rangers-hack/challenges
    - ~2 weeks left
    - Twitter spaces Thursday and Friday
+       - other ideas?
    - thank you PouPou for the really inspirational Friday "workshop"
        - other ideas?
    - improvements on website!
