@@ -3,11 +3,9 @@
 ## Hackathons
 
 We have quarterly Hackathons - if you might be interested in collaborating on a hackathon, please get in touch.  
-Our next Hackathon is in late April of 2023, corresponding with the Gitcoin Beta Public Goods funding round.  
+We currently estimate that the next hackathon will kick off in August of 2023 corresponding with a Gitcoin Public Goods funding round.  
 
-You can join the Regen Rangers Hackathon NOW - it kicks off April 25th and ends May 15th.
-
-**Please visit our hackathon site here:  [Regen Rangers Hackathon](https://app.buidlbox.io/opendata/regen-rangers-hack)**
+Please visit our most recent hackathon site here - this was our **THIRD HACKATHON**:  [Regen Rangers Hackathon](https://app.buidlbox.io/opendata/regen-rangers-hack)
 
 > We have an archive for our hackathons here:
 [https://github.com/OpenDataforWeb3/hackathon](https://github.com/OpenDataforWeb3/hackathon)
@@ -45,7 +43,7 @@ Subscribe to the Events Calendar by adding [this URL](https://calendar.google.co
 ## Other Links
 
 - WHY the ODC? Check out our [PRIMER](https://www.loom.com/share/bd5a722fdd91444b81e525f650f2e857) video by EPowell
-- February 2023 presentation & other presentations available [HERE](https://docs.google.com/presentation/d/1Ic4p9o2pLHETjBv1N9v4wkLTYToZxh-GP6Bo8ICtkko/edit?usp=sharing)
+- June 2023 presentation & other presentations available [HERE](https://docs.google.com/presentation/d/1M311DHw-NfPAl1DTipgP4bZoXpEv0ujfN_xR-xABndg/edit?usp=sharing)
 - Our [Gnosis Safe Wallet](https://app.safe.global/eth:0xA2b40C0db9d1FADffaA122DdbFE1bb0Ee4fB1EAC/home)
 - [Launch Announcement of the ODC, Nov 2022](https://gov.gitcoin.co/t/gitcoin-starts-and-supports-the-opendata-community/11886)
 - [Gitcoin FDD Github](https://github.com/Fraud-Detection-and-Defense) including useful Lego docs with more to come
