@@ -3,7 +3,7 @@
 ## Hackathons
 
 We have quarterly Hackathons - if you might be interested in collaborating on a hackathon, please get in touch.  
-We currently estimate that the next hackathon will kick off in August of 2023 corresponding with a Gitcoin Public Goods funding round.  
+We are not having a Hackathon this August - however we are working to support and protect the round.  
 
 Please visit our most recent hackathon site here - this was our **THIRD HACKATHON**:  [Regen Rangers Hackathon](https://app.buidlbox.io/opendata/regen-rangers-hack)
 
