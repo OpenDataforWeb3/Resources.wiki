@@ -14,6 +14,13 @@ Please visit our most recent hackathon site here - this was our **THIRD HACKATHO
 
 > Our **FIRST HACKATHON** was in October 2022. [Check out the submissions here](https://docs.google.com/spreadsheets/d/1J9KFdMi04T5FP5s7u_PoU_n_iAvtZVRGJxB_DJxaJRc/edit#gid=0)
 
+## Governance
+
+We have outlined our approach to governance on our forums:
+[Governance Forum](https://forum.opendatacommunity.org/)
+
+As you can see, we are adopting the Hats Protocol to have assigned roles, starting with the ODC Jedi, a group of committed and active individuals.  We have outlined on the Forum our approach to elect these members and other important aspects as well.  
+
 ## Legos
 
 We are well known for the use of Legos - packaged and containerized algorithms.  By building and sharing Legos we believe we can help to make web3 data analysis more transparent and modular.  More information about these Legos can be found:
