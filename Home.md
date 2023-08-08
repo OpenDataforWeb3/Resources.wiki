@@ -10,10 +10,6 @@ Please visit our most recent hackathon site here - this was our **THIRD HACKATHO
 > We have an archive for our hackathons here:
 [https://github.com/OpenDataforWeb3/hackathon](https://github.com/OpenDataforWeb3/hackathon)
 
-> Our **SECOND HACKATHON** Databuilders, ENDED January 31st, 2023. Check out the [hackathon HERE](https://github.com/OpenDataforWeb3/hackathon/blob/main/January%202023%20-%20DataBuilders%20Hackathon.md)
-
-> Our **FIRST HACKATHON** was in October 2022. [Check out the submissions here](https://docs.google.com/spreadsheets/d/1J9KFdMi04T5FP5s7u_PoU_n_iAvtZVRGJxB_DJxaJRc/edit#gid=0)
-
 ## Governance
 
 We have outlined our approach to governance on our forums:
@@ -33,13 +29,9 @@ We are well known for the use of Legos - packaged and containerized algorithms. 
 
 ## Community Meetings
 
-You can see agendas and notes from weekly workgroup and overall community [discussions here](https://github.com/OpenDataforWeb3/Resources/wiki/Meeting-Notes)
+We believe in being an async community, collaborating around the world and thereby across many time zones. Therefore we limit our meetings.
 
-These are held in our Discord meeting room typically.  
-
-You can also subscribe to our meetings and events schedule [here in our Calendar](https://calendar.google.com/calendar/u/0/embed?src=698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932@group.calendar.google.com&ctz=America/Los_Angeles)
-
-Subscribe to the Events Calendar by adding [this URL](https://calendar.google.com/calendar/ical/698a35b1c1a24bdae78f30cbe3fc081c5fbb681c748a45df61040c6e6f26c932%40group.calendar.google.com/public/basic.ics) to gcal. Instructions can be [found here](https://support.google.com/calendar/answer/37100?hl=en&co=GENIE.Platform%3DDesktop&oco=1).
+We do tend to meet usually Tuesday mornings pacific time in our Discord meeting room.  
 
 ## Communication through [ODC Discord](https://discord.gg/havA38Xa7q) & [Twitter Account](https://twitter.com/OpenDataforWeb3)
 
